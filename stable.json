@@ -1,7 +1,7 @@
 {
   "produit": "G2S-Rentabilite-Windows-x64",
-  "version": "0.4.10",
-  "taille": 726016,
-  "sha256": "e6deee037b9bc2c48d5aa94b7fc98fdb90831318db9b6284ca08f7ca76bd1400",
-  "nouveautes": "Clients et secteurs datés, répartition de sites et sites non inclus. Alertes interactives, correspondances Sage mémorisées, agents manuels et motifs de retrait des coûts. Contrôle des plannings à partir de la prépaie, avec exceptions, revue indépendante et exports PDF et Excel. Sur deux PC, enregistre ton travail et attends la synchronisation OneDrive avant de changer de poste."
+  "version": "0.4.11",
+  "taille": 749568,
+  "sha256": "04d0330419ec247451292c535c47ebfd22a4eb901c033a335d18a8bf9924c317",
+  "nouveautes": "Dans Plannings, clique sur un agent pour déplier ses anomalies. Tu peux marquer un ou plusieurs agents comme non concernés dès le mois ouvert et pour les mois suivants. Décoche leur nom pour les réintégrer à partir du mois choisi. Ce réglage ne modifie ni la rentabilité ni les rapports déjà produits."
 }

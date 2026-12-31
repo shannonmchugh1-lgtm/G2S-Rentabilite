@@ -4,13 +4,13 @@ Ce dépôt distribue les mises à jour de l’application Windows x64. Il contie
 
 ## Sur le PC
 
-Depuis les versions 0.4, 0.4.1 ou 0.4.2, ferme G2S puis ouvre le [correctif Windows 0.4.10](https://github.com/shannonmchugh1-lgtm/G2S-Rentabilite/raw/refs/heads/main/windows/G2S-Mise-a-jour-0.4.10.exe). Si le sélecteur apparaît, choisis le fichier G2S-Rentabilite.exe du dossier habituel. Tu peux conserver ton raccourci.
+Depuis les versions 0.4, 0.4.1 ou 0.4.2, ferme G2S puis ouvre le [correctif Windows 0.4.11](https://github.com/shannonmchugh1-lgtm/G2S-Rentabilite/raw/refs/heads/main/windows/G2S-Mise-a-jour-0.4.11.exe). Si le sélecteur apparaît, choisis le fichier G2S-Rentabilite.exe du dossier habituel. Tu peux conserver ton raccourci.
 
 À partir de la version 0.4.3, ouvre **Mises à jour** en bas à gauche. Aucun compte GitHub ni mot de passe n’est nécessaire.
 
-La recherche en arrière-plan reste facultative. Le logiciel propose **Installer maintenant** ou **Plus tard**. Si tu travailles en 0.4.8 ou 0.4.9, enregistre les corrections en cours et le brouillon avant l’installation. Ouvre le logiciel sans reprendre ce brouillon pour lancer la mise à jour. Le correctif ne modifie ni les données utilisateur ni les exports.
+La recherche en arrière-plan reste facultative. Le logiciel propose **Installer maintenant** ou **Plus tard**. Si tu travailles avec une version de 0.4.8 à 0.4.10, enregistre les corrections en cours et le brouillon avant l’installation. Ouvre le logiciel sans reprendre ce brouillon pour lancer la mise à jour. Le correctif ne modifie ni les données utilisateur ni les exports.
 
-## Reprendre un mois · version 0.4.10
+## Reprendre un mois · version 0.4.11
 
 Termine et exporte le travail ouvert dans les versions antérieures à 0.4.8 avant de les fermer. Elles ne créent pas de brouillon.
 
@@ -63,6 +63,18 @@ Le classeur Excel détaillé est nominatif et confidentiel. Le filtre **Rubrique
 ## Plannings
 
 Ouvre **Plannings → Ouvrir ou reprendre le contrôle** puis importe la prépaie collective COMÈTE avec les horaires détaillés. Tu peux lancer cette revue indépendamment de la rentabilité. **Affecter les sites** ouvre les secteurs du mois, même si aucun fichier de facturation ou de coût n’a été importé.
+
+### Anomalies par agent
+
+Le filtre **À revoir** regroupe les anomalies à traiter sous le nom de chaque agent. Clique sur le nom pour déplier ou replier les détails. Double-clique sur une anomalie pour l’examiner. **Tous les agents** permet aussi de retrouver les personnes contrôlées sans anomalie.
+
+Pour retirer un ou plusieurs agents de l’ensemble des contrôles de planning, sélectionne leurs noms avec Ctrl ou Maj, clique sur **Marquer non concerné** et confirme les cases cochées. Pour les réintégrer, ouvre le mois de reprise, clique sur **Agents non concernés**, décoche les noms et confirme. Le choix reste valable à compter du mois ouvert et jusqu’au prochain changement prévu.
+
+Les personnes écartées ne figurent plus dans les anomalies ni dans les rapports de planning. Les données de rentabilité, les mois antérieurs et les rapports déjà produits restent intacts. Le dossier de travail privé conserve les noms, matricules et dates de ces choix. Le logiciel vérifie le matricule et l’identité COMÈTE pour réutiliser une décision.
+
+Pour traiter plusieurs anomalies du même motif, sélectionne les lignes de détail ou filtre par motif et clique sur **Sélectionner les anomalies**, puis sur **Traiter la sélection**.
+
+### Seuils et rapports
 
 Vérifie les **Seuils** de suivi interne et les **Exceptions** par agent. Les alertes portent notamment sur les cumuls de travail, les enchaînements, les repos, les trajets, les nuits, les formations et les écarts de lecture. Les agents réels sont contrôlés, y compris ceux écartés de la rentabilité. Les profils tests et génériques sont retirés. Vérifie les lectures incomplètes, les premiers jours sans mois précédent et les affectations à plusieurs secteurs.
 
