@@ -1,7 +1,7 @@
 {
   "produit": "G2S-Rentabilite-Windows-x64",
-  "version": "0.4.7",
-  "taille": 454144,
-  "sha256": "7fd0e04871ab23e202290e30e05a791237fa6b7098135503e140a80118581c17",
-  "nouveautes": "Rapprochement automatique des matricules qui diffèrent par des zéros initiaux si le nom et le prénom concordent sans ambiguïté. Les agents sans heures sur site et avec un coût employeur nul sont retirés automatiquement. Les coûts vides restent à vérifier. Dans Imports du mois, clique sur « Activer les exclusions » avant la première prépaie pour appliquer ta liste privée sur ce PC."
+  "version": "0.4.8",
+  "taille": 543232,
+  "sha256": "ed97d6a45df6b0d5f23337c22fa3e06fbe12462ee0898827ee7e1cf7144ce149",
+  "nouveautes": "Reprise du travail et sauvegarde des corrections sur ce PC ou dans un dossier OneDrive privé. Validation groupée par motif et suivi des sites par secteur et par chef de secteur, mois par mois."
 }

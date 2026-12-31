@@ -4,15 +4,31 @@ Ce dépôt distribue les mises à jour de l’application Windows x64. Il contie
 
 ## Sur le PC
 
-Depuis les versions 0.4, 0.4.1 ou 0.4.2, ferme G2S puis ouvre le [correctif Windows 0.4.7](https://github.com/shannonmchugh1-lgtm/G2S-Rentabilite/raw/refs/heads/main/windows/G2S-Mise-a-jour-0.4.7.exe). Si le sélecteur apparaît, choisis le fichier G2S-Rentabilite.exe du dossier habituel. Tu peux conserver ton raccourci.
+Depuis les versions 0.4, 0.4.1 ou 0.4.2, ferme G2S puis ouvre le [correctif Windows 0.4.8](https://github.com/shannonmchugh1-lgtm/G2S-Rentabilite/raw/refs/heads/main/windows/G2S-Mise-a-jour-0.4.8.exe). Si le sélecteur apparaît, choisis le fichier G2S-Rentabilite.exe du dossier habituel. Tu peux conserver ton raccourci.
 
 À partir de la version 0.4.3, ouvre **Mises à jour** en bas à gauche. Aucun compte GitHub ni mot de passe n’est nécessaire.
 
 La recherche en arrière-plan reste facultative. Le logiciel propose **Installer maintenant** ou **Plus tard**. Termine le dossier en cours et enregistre tes réglages avant l’installation. Le correctif ne modifie ni les données utilisateur ni les exports.
 
-## Rapprochements et exclusions · version 0.4.7
+## Reprendre un mois · version 0.4.8
 
-Dans **Imports du mois**, clique sur **Activer les exclusions** et choisis le fichier privé G2S-Exclusions.json avant de charger la prépaie ou les coûts Sage. Le bandeau **Liste privée active** confirme que la règle sera appliquée sur ce PC les mois suivants. Cette liste reste confidentielle et est distribuée séparément du logiciel.
+Installe le programme dans un dossier local sur chacun des deux PC. Termine et exporte le travail ouvert dans les versions antérieures à 0.4.8 avant de les fermer. Elles ne créent pas de brouillon.
+
+Dans **Sauvegardes → Choisir un dossier…**, sélectionne un emplacement privé sur le premier PC. Le logiciel crée un dossier **G2S-Travail** avec les brouillons, les résultats validés et les réglages. Si tu choisis OneDrive, attends la fin de la synchronisation, puis sélectionne ce même dossier sur le deuxième PC. Les données de départ restent sur le premier PC.
+
+Les imports et corrections confirmés sont enregistrés automatiquement. Termine les saisies en cours, clique sur **Enregistrer et quitter**, attends la synchronisation puis clique sur **Reprendre** sur l’autre PC. Le logiciel retrouve la page, les filtres et la sélection. Utilise un seul PC à la fois.
+
+Les brouillons contiennent des données de paie que G2S ne chiffre pas. Réserve ce dossier aux personnes autorisées. La validation du mois après export retire le brouillon actif et conserve les marges dans l’historique. Aucun fichier de travail n’est transmis au dépôt de mise à jour.
+
+## Corrections groupées et secteurs
+
+Filtre les lignes par motif, par exemple **Montant atypique**. Utilise **Tout sélectionner** ou les touches Ctrl et Maj, puis **Valider la sélection**. Vérifie le résumé avant confirmation. Toute décision qui demande encore une affectation ou un montant reste individuelle.
+
+Dans **Secteurs**, choisis le mois d’effet et crée le secteur avec son responsable. Sélectionne les sites à affecter et choisis le mois seul ou une reconduction pour les mois suivants. Le tableau de bord et la revue PDF présentent les résultats par secteur. Le classeur détaillé permet également de filtrer par chef de secteur.
+
+## Rapprochements et exclusions
+
+Dans **Imports du mois**, clique sur **Activer les exclusions** et choisis le fichier privé G2S-Exclusions.json avant de charger la prépaie ou les coûts Sage. Le bandeau **Liste privée active** confirme que la règle sera appliquée dans ce dossier de travail les mois suivants. Cette liste reste confidentielle et est distribuée séparément du logiciel.
 
 Les comptes de test et les fiches génériques numérotées sont écartés automatiquement. Une fois la prépaie et le fichier Sage chargés, le logiciel écarte aussi les agents dont le coût est explicitement nul et qui n’ont aucune heure sur site. Les coûts vides et les autres cas à contrôler restent dans **Corrections**. Les totaux affichés après import tiennent compte de ces exclusions.
 
