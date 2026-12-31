@@ -1,7 +1,7 @@
 {
   "produit": "G2S-Rentabilite-Windows-x64",
-  "version": "0.4.11",
-  "taille": 749568,
-  "sha256": "04d0330419ec247451292c535c47ebfd22a4eb901c033a335d18a8bf9924c317",
-  "nouveautes": "Dans Plannings, clique sur un agent pour déplier ses anomalies. Tu peux marquer un ou plusieurs agents comme non concernés dès le mois ouvert et pour les mois suivants. Décoche leur nom pour les réintégrer à partir du mois choisi. Ce réglage ne modifie ni la rentabilité ni les rapports déjà produits."
+  "version": "0.4.12",
+  "taille": 767488,
+  "sha256": "7a6b1d51372170e3f4615989ba710b512705c23c2ebe74d25a87815d03fa93fa",
+  "nouveautes": "Dans Plannings, sélectionne un ou plusieurs noms avec Ctrl ou Maj puis clique sur « Tout valider ». Le récapitulatif réunit les anomalies à traiter ou en attente de ces agents, tous motifs confondus, même si un filtre les masque. Complète les secteurs manquants puis confirme une seule fois. Les exclusions, les exceptions et les décisions déjà prises sont conservées."
 }

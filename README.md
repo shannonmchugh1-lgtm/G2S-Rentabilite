@@ -4,13 +4,13 @@ Ce dépôt distribue les mises à jour de l’application Windows x64. Il contie
 
 ## Sur le PC
 
-Depuis les versions 0.4, 0.4.1 ou 0.4.2, ferme G2S puis ouvre le [correctif Windows 0.4.11](https://github.com/shannonmchugh1-lgtm/G2S-Rentabilite/raw/refs/heads/main/windows/G2S-Mise-a-jour-0.4.11.exe). Si le sélecteur apparaît, choisis le fichier G2S-Rentabilite.exe du dossier habituel. Tu peux conserver ton raccourci.
+Depuis les versions 0.4, 0.4.1 ou 0.4.2, ferme G2S puis ouvre le [correctif Windows 0.4.12](https://github.com/shannonmchugh1-lgtm/G2S-Rentabilite/raw/refs/heads/main/windows/G2S-Mise-a-jour-0.4.12.exe). Si le sélecteur apparaît, choisis le fichier G2S-Rentabilite.exe du dossier habituel. Tu peux conserver ton raccourci.
 
 À partir de la version 0.4.3, ouvre **Mises à jour** en bas à gauche. Aucun compte GitHub ni mot de passe n’est nécessaire.
 
-La recherche en arrière-plan reste facultative. Le logiciel propose **Installer maintenant** ou **Plus tard**. Si tu travailles avec une version de 0.4.8 à 0.4.10, enregistre les corrections en cours et le brouillon avant l’installation. Ouvre le logiciel sans reprendre ce brouillon pour lancer la mise à jour. Le correctif ne modifie ni les données utilisateur ni les exports.
+La recherche en arrière-plan reste facultative. Le logiciel propose **Installer maintenant** ou **Plus tard**. Si tu travailles avec une version de 0.4.8 à 0.4.11, enregistre les corrections en cours et le brouillon avant l’installation. Ouvre le logiciel sans reprendre ce brouillon pour lancer la mise à jour. Le correctif ne modifie ni les données utilisateur ni les exports.
 
-## Reprendre un mois · version 0.4.11
+## Reprendre un mois · version 0.4.12
 
 Termine et exporte le travail ouvert dans les versions antérieures à 0.4.8 avant de les fermer. Elles ne créent pas de brouillon.
 
@@ -72,7 +72,13 @@ Pour retirer un ou plusieurs agents de l’ensemble des contrôles de planning, 
 
 Les personnes écartées ne figurent plus dans les anomalies ni dans les rapports de planning. Les données de rentabilité, les mois antérieurs et les rapports déjà produits restent intacts. Le dossier de travail privé conserve les noms, matricules et dates de ces choix. Le logiciel vérifie le matricule et l’identité COMÈTE pour réutiliser une décision.
 
-Pour traiter plusieurs anomalies du même motif, sélectionne les lignes de détail ou filtre par motif et clique sur **Sélectionner les anomalies**, puis sur **Traiter la sélection**.
+### Tout valider pour un ou plusieurs agents
+
+Sélectionne le nom d’un agent, ou plusieurs noms avec Ctrl ou Maj, puis clique sur **Tout valider**. Le nombre entre parenthèses comprend toutes les anomalies à traiter ou en attente de ces agents pour le mois ouvert. Le récapitulatif signale celles qui étaient masquées par les filtres. Les anomalies écartées, les exceptions et les agents non concernés restent exclus.
+
+Vérifie les lignes du récapitulatif. Les secteurs et commentaires existants sont conservés. Si des secteurs manquent, coche les destinataires et affecte-les aux lignes de ton choix ou à toutes les lignes restantes. Confirme une seule fois pour enregistrer l’ensemble. **Annuler** ferme le récapitulatif sans changer les décisions.
+
+Pour confirmer seulement certaines anomalies de motifs différents, sélectionne leurs lignes de détail avec Ctrl ou Maj et utilise **Valider la sélection**. Pour traiter plusieurs anomalies du même motif, filtre par motif et clique sur **Sélectionner les anomalies**, puis sur **Traiter la sélection**.
 
 ### Seuils et rapports
 
