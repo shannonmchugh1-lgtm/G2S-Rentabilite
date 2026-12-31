@@ -1,7 +1,7 @@
 {
   "produit": "G2S-Rentabilite-Windows-x64",
-  "version": "0.4.13",
-  "taille": 776192,
-  "sha256": "dee3301557dec52607c803562fa9794a46b962838ec97683c0d052dd54d75bbf",
-  "nouveautes": "Dans Plannings, sélectionne un ou plusieurs noms avec Ctrl ou Maj puis clique sur « Écarter pour ce mois ». Vérifie tous les motifs avant de confirmer. Une case permet d’inclure aussi les anomalies déjà confirmées. Le choix reste limité au mois ouvert. Les agents sont de nouveau contrôlés les mois suivants."
+  "version": "0.4.14",
+  "taille": 813056,
+  "sha256": "49e8de887d9a1692b25ef8ec15b5aa607cf13c0af6b8302b51bac2c0737d7437",
+  "nouveautes": "Le PDF de planning présente les anomalies confirmées par secteur, la part du CA HT des sites touchés et les cas pour 10 000 € de CA. Retrouve les évolutions mensuelles et les moyennes annuelles. Utilise la facturation du mois ouvert ou sélectionne un Excel de rentabilité G2S à la clôture. Dans Plannings, ouvre « Bilans par secteur » pour reprendre les anciens Excel de planning ou exporter une synthèse sans le détail des agents."
 }

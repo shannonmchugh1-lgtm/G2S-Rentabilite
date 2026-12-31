@@ -4,13 +4,13 @@ Ce dépôt distribue les mises à jour de l’application Windows x64. Il contie
 
 ## Sur le PC
 
-Depuis les versions 0.4, 0.4.1 ou 0.4.2, ferme G2S puis ouvre le [correctif Windows 0.4.13](https://github.com/shannonmchugh1-lgtm/G2S-Rentabilite/raw/refs/heads/main/windows/G2S-Mise-a-jour-0.4.13.exe). Si le sélecteur apparaît, choisis le fichier G2S-Rentabilite.exe du dossier habituel. Tu peux conserver ton raccourci.
+Depuis les versions 0.4, 0.4.1 ou 0.4.2, ferme G2S puis ouvre le [correctif Windows 0.4.14](https://github.com/shannonmchugh1-lgtm/G2S-Rentabilite/raw/refs/heads/main/windows/G2S-Mise-a-jour-0.4.14.exe). Si le sélecteur apparaît, choisis le fichier G2S-Rentabilite.exe du dossier habituel. Tu peux conserver ton raccourci.
 
 À partir de la version 0.4.3, ouvre **Mises à jour** en bas à gauche. Aucun compte GitHub ni mot de passe n’est nécessaire.
 
-La recherche en arrière-plan reste facultative. Le logiciel propose **Installer maintenant** ou **Plus tard**. Si tu travailles avec une version de 0.4.8 à 0.4.12, enregistre les corrections en cours et le brouillon avant l’installation. Ouvre le logiciel sans reprendre ce brouillon pour lancer la mise à jour. Le correctif ne modifie ni les données utilisateur ni les exports.
+La recherche en arrière-plan reste facultative. Le logiciel propose **Installer maintenant** ou **Plus tard**. Si tu travailles avec une version de 0.4.8 à 0.4.13, enregistre les corrections en cours et le brouillon avant l’installation. Ouvre le logiciel sans reprendre ce brouillon pour lancer la mise à jour. Le correctif ne modifie ni les données utilisateur ni les exports.
 
-## Reprendre un mois · version 0.4.13
+## Reprendre un mois · version 0.4.14
 
 Termine et exporte le travail ouvert dans les versions antérieures à 0.4.8 avant de les fermer. Elles ne créent pas de brouillon.
 
@@ -93,6 +93,16 @@ Vérifie les **Seuils** de suivi interne et les **Exceptions** par agent. Les al
 Après traitement de tous les cas, **Finaliser • PDF et Excel** génère un PDF par sections et un Excel filtrable. Seules les anomalies confirmées figurent dans les rapports. Ces deux documents sont nominatifs et confidentiels. Une même référence dans plusieurs secteurs désigne une seule anomalie.
 
 Le dossier de travail privé contient aussi les réglages, les correspondances enregistrées et les brouillons de planning. À la clôture du planning, le brouillon correspondant est retiré. Les créneaux utiles du dernier mois finalisé, indexés sans nom en clair, permettent le contrôle des enchaînements entre deux mois. Le guide LIRE-MOI.txt du logiciel détaille les réglages et fichiers de travail.
+
+### Bilans par secteur
+
+Le PDF de planning commence par les indicateurs du mois et un graphique annuel. Une anomalie confirmée compte une fois dans chaque secteur destinataire. Le total général compte chaque référence une seule fois. La part du CA concerné rapporte le CA net HT des sites touchés par au moins une anomalie confirmée au CA net HT du secteur. Chaque site compte une seule fois dans son secteur de facturation. La fréquence indique le nombre de cas confirmés pour 10 000 € de CA net HT.
+
+À la clôture, le logiciel utilise la facturation contrôlée du même mois si elle est ouverte. Tu peux aussi choisir un Excel G2S de rentabilité complet pour ce mois. En cas de CA manquant ou non positif, le nombre de cas reste disponible. Un tiret indique une valeur indisponible.
+
+Les écarts comparent chaque mois au mois civil précédent, y compris janvier à décembre. La variation de la part de CA s’exprime en points. Les moyennes annuelles sont les moyennes des valeurs mensuelles disponibles de janvier au mois choisi, zéros inclus. Le PDF donne le nombre de mois utilisés pour chaque indicateur.
+
+Après les deux exports, le logiciel garde un bilan par mois dans le dossier de travail. Ces bilans regroupent les indicateurs par secteur et au global, sans identités d’agents ni montants de CA. Pour compléter l’année, ouvre **Plannings → Bilans par secteur → Reprendre un Excel de planning**. Choisis l’ancien classeur G2S-Plannings puis, pour les ratios, la revue de rentabilité correspondante. Vérifie les secteurs et les codes site pour la période concernée. Les anciens rapports peuvent manquer de détails sur les autres secteurs. Tu peux exporter la synthèse PDF actualisée sans le détail des agents ou retirer un bilan des comparaisons. Les rapports déjà produits et les marges restent intacts.
 
 ## Publication
 
