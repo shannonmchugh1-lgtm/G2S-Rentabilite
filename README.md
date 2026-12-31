@@ -4,13 +4,13 @@ Ce dépôt distribue les mises à jour de l’application Windows x64. Il contie
 
 ## Sur le PC
 
-Depuis les versions 0.4, 0.4.1 ou 0.4.2, ferme G2S puis ouvre le [correctif Windows 0.4.14](https://github.com/shannonmchugh1-lgtm/G2S-Rentabilite/raw/refs/heads/main/windows/G2S-Mise-a-jour-0.4.14.exe). Si le sélecteur apparaît, choisis le fichier G2S-Rentabilite.exe du dossier habituel. Tu peux conserver ton raccourci.
+Depuis les versions 0.4, 0.4.1 ou 0.4.2, ferme G2S puis ouvre le [correctif Windows 0.4.15](https://github.com/shannonmchugh1-lgtm/G2S-Rentabilite/raw/refs/heads/main/windows/G2S-Mise-a-jour-0.4.15.exe). Si le sélecteur apparaît, choisis le fichier G2S-Rentabilite.exe du dossier habituel. Tu peux conserver ton raccourci.
 
 À partir de la version 0.4.3, ouvre **Mises à jour** en bas à gauche. Aucun compte GitHub ni mot de passe n’est nécessaire.
 
-La recherche en arrière-plan reste facultative. Le logiciel propose **Installer maintenant** ou **Plus tard**. Si tu travailles avec une version de 0.4.8 à 0.4.13, enregistre les corrections en cours et le brouillon avant l’installation. Ouvre le logiciel sans reprendre ce brouillon pour lancer la mise à jour. Le correctif ne modifie ni les données utilisateur ni les exports.
+La recherche en arrière-plan reste facultative. Le logiciel propose **Installer maintenant** ou **Plus tard**. Si tu travailles avec une version de 0.4.8 à 0.4.14, enregistre les corrections en cours et le brouillon avant l’installation. Ouvre le logiciel sans reprendre ce brouillon pour lancer la mise à jour. Le correctif ne modifie ni les données utilisateur ni les exports.
 
-## Reprendre un mois · version 0.4.14
+## Reprendre un mois · version 0.4.15
 
 Termine et exporte le travail ouvert dans les versions antérieures à 0.4.8 avant de les fermer. Elles ne créent pas de brouillon.
 
@@ -21,6 +21,12 @@ Dans **Sauvegardes → Choisir un dossier…**, sélectionne un emplacement priv
 Les imports et corrections confirmés sont enregistrés automatiquement. Termine les saisies en cours, clique sur **Enregistrer et quitter**, attends la synchronisation puis clique sur **Reprendre** sur l’autre PC. Le logiciel retrouve la page, les filtres et la sélection. Utilise un seul PC à la fois.
 
 Les brouillons contiennent des données de paie que G2S ne chiffre pas. Réserve ce dossier aux personnes autorisées. La validation du mois après export retire le brouillon actif et conserve les marges dans l’historique. Aucun fichier de travail n’est transmis au dépôt de mise à jour.
+
+## Noms des sites dans le PDF de rentabilité
+
+Les deux classements, les Top 5, les cinq derniers, les tableaux par client et par secteur, la rubrique « Autres » et les comparaisons affichent les noms des sites ou des marchés. Les codes restent disponibles dans le logiciel et dans Excel.
+
+Si un nom manque pour le mois ouvert, choisis **Revue mensuelle → Noms à compléter**, saisis le libellé et clique sur **Appliquer les noms**. Pour le conserver, utilise **Clients et marchés → Enregistrer pour les prochains mois**. Pour un site absent, le rapport recherche le libellé enregistré à la date de comparaison. Sans libellé disponible, il affiche « Site à nommer » et précise le client si possible. Tu peux toujours exporter le PDF.
 
 ## Clients et secteurs
 

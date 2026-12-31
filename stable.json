@@ -1,7 +1,7 @@
 {
   "produit": "G2S-Rentabilite-Windows-x64",
-  "version": "0.4.14",
-  "taille": 813056,
-  "sha256": "49e8de887d9a1692b25ef8ec15b5aa607cf13c0af6b8302b51bac2c0737d7437",
-  "nouveautes": "Le PDF de planning présente les anomalies confirmées par secteur, la part du CA HT des sites touchés et les cas pour 10 000 € de CA. Retrouve les évolutions mensuelles et les moyennes annuelles. Utilise la facturation du mois ouvert ou sélectionne un Excel de rentabilité G2S à la clôture. Dans Plannings, ouvre « Bilans par secteur » pour reprendre les anciens Excel de planning ou exporter une synthèse sans le détail des agents."
+  "version": "0.4.15",
+  "taille": 822784,
+  "sha256": "fb8b83b961af4b6ec5f9463a7ec5f21ade7773f8c4d0ea46d4d616f4fdf40e69",
+  "nouveautes": "Le PDF de rentabilité affiche les noms des sites dans les classements en euros et en pourcentage, les détails et les comparaisons. Les noms longs ont plus de place. Si un nom manque, ouvre « Noms à compléter » dans Revue mensuelle. Les codes restent disponibles dans le logiciel et dans Excel."
 }
