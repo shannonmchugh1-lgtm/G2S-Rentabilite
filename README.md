@@ -4,13 +4,13 @@ Ce dépôt distribue les mises à jour de l’application Windows x64. Il contie
 
 ## Sur le PC
 
-Depuis les versions 0.4, 0.4.1 ou 0.4.2, ferme G2S puis ouvre le [correctif Windows 0.4.12](https://github.com/shannonmchugh1-lgtm/G2S-Rentabilite/raw/refs/heads/main/windows/G2S-Mise-a-jour-0.4.12.exe). Si le sélecteur apparaît, choisis le fichier G2S-Rentabilite.exe du dossier habituel. Tu peux conserver ton raccourci.
+Depuis les versions 0.4, 0.4.1 ou 0.4.2, ferme G2S puis ouvre le [correctif Windows 0.4.13](https://github.com/shannonmchugh1-lgtm/G2S-Rentabilite/raw/refs/heads/main/windows/G2S-Mise-a-jour-0.4.13.exe). Si le sélecteur apparaît, choisis le fichier G2S-Rentabilite.exe du dossier habituel. Tu peux conserver ton raccourci.
 
 À partir de la version 0.4.3, ouvre **Mises à jour** en bas à gauche. Aucun compte GitHub ni mot de passe n’est nécessaire.
 
-La recherche en arrière-plan reste facultative. Le logiciel propose **Installer maintenant** ou **Plus tard**. Si tu travailles avec une version de 0.4.8 à 0.4.11, enregistre les corrections en cours et le brouillon avant l’installation. Ouvre le logiciel sans reprendre ce brouillon pour lancer la mise à jour. Le correctif ne modifie ni les données utilisateur ni les exports.
+La recherche en arrière-plan reste facultative. Le logiciel propose **Installer maintenant** ou **Plus tard**. Si tu travailles avec une version de 0.4.8 à 0.4.12, enregistre les corrections en cours et le brouillon avant l’installation. Ouvre le logiciel sans reprendre ce brouillon pour lancer la mise à jour. Le correctif ne modifie ni les données utilisateur ni les exports.
 
-## Reprendre un mois · version 0.4.12
+## Reprendre un mois · version 0.4.13
 
 Termine et exporte le travail ouvert dans les versions antérieures à 0.4.8 avant de les fermer. Elles ne créent pas de brouillon.
 
@@ -71,6 +71,12 @@ Le filtre **À revoir** regroupe les anomalies à traiter sous le nom de chaque 
 Pour retirer un ou plusieurs agents de l’ensemble des contrôles de planning, sélectionne leurs noms avec Ctrl ou Maj, clique sur **Marquer non concerné** et confirme les cases cochées. Pour les réintégrer, ouvre le mois de reprise, clique sur **Agents non concernés**, décoche les noms et confirme. Le choix reste valable à compter du mois ouvert et jusqu’au prochain changement prévu.
 
 Les personnes écartées ne figurent plus dans les anomalies ni dans les rapports de planning. Les données de rentabilité, les mois antérieurs et les rapports déjà produits restent intacts. Le dossier de travail privé conserve les noms, matricules et dates de ces choix. Le logiciel vérifie le matricule et l’identité COMÈTE pour réutiliser une décision.
+
+### Écarter les anomalies pour le mois ouvert
+
+Dans **Plannings**, sélectionne un ou plusieurs noms avec Ctrl ou Maj et clique sur **Écarter pour ce mois**. Vérifie le mois de la revue et les anomalies à traiter ou en attente, tous motifs confondus, même si les filtres en masquaient certaines. Une case permet d’inclure aussi les anomalies déjà confirmées. Confirme une seule fois, même sans secteur attribué.
+
+Retrouve les lignes avec le filtre **Écartée**. Avant la clôture, double-clique sur une ligne et choisis **À traiter** pour la rouvrir. Les anomalies écartées sont absentes des rapports de planning. Les agents sont de nouveau contrôlés le mois suivant. **Marquer non concerné** reste réservé aux exclusions durables.
 
 ### Tout valider pour un ou plusieurs agents
 

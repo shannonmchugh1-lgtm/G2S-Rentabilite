@@ -1,7 +1,7 @@
 {
   "produit": "G2S-Rentabilite-Windows-x64",
-  "version": "0.4.12",
-  "taille": 767488,
-  "sha256": "7a6b1d51372170e3f4615989ba710b512705c23c2ebe74d25a87815d03fa93fa",
-  "nouveautes": "Dans Plannings, sélectionne un ou plusieurs noms avec Ctrl ou Maj puis clique sur « Tout valider ». Le récapitulatif réunit les anomalies à traiter ou en attente de ces agents, tous motifs confondus, même si un filtre les masque. Complète les secteurs manquants puis confirme une seule fois. Les exclusions, les exceptions et les décisions déjà prises sont conservées."
+  "version": "0.4.13",
+  "taille": 776192,
+  "sha256": "dee3301557dec52607c803562fa9794a46b962838ec97683c0d052dd54d75bbf",
+  "nouveautes": "Dans Plannings, sélectionne un ou plusieurs noms avec Ctrl ou Maj puis clique sur « Écarter pour ce mois ». Vérifie tous les motifs avant de confirmer. Une case permet d’inclure aussi les anomalies déjà confirmées. Le choix reste limité au mois ouvert. Les agents sont de nouveau contrôlés les mois suivants."
 }
