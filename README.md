@@ -4,13 +4,13 @@ Ce dépôt distribue les mises à jour de l’application Windows x64. Il contie
 
 ## Sur le PC
 
-Depuis les versions 0.4, 0.4.1 ou 0.4.2, ferme G2S puis ouvre le [correctif Windows 0.4.9](https://github.com/shannonmchugh1-lgtm/G2S-Rentabilite/raw/refs/heads/main/windows/G2S-Mise-a-jour-0.4.9.exe). Si le sélecteur apparaît, choisis le fichier G2S-Rentabilite.exe du dossier habituel. Tu peux conserver ton raccourci.
+Depuis les versions 0.4, 0.4.1 ou 0.4.2, ferme G2S puis ouvre le [correctif Windows 0.4.10](https://github.com/shannonmchugh1-lgtm/G2S-Rentabilite/raw/refs/heads/main/windows/G2S-Mise-a-jour-0.4.10.exe). Si le sélecteur apparaît, choisis le fichier G2S-Rentabilite.exe du dossier habituel. Tu peux conserver ton raccourci.
 
 À partir de la version 0.4.3, ouvre **Mises à jour** en bas à gauche. Aucun compte GitHub ni mot de passe n’est nécessaire.
 
-La recherche en arrière-plan reste facultative. Le logiciel propose **Installer maintenant** ou **Plus tard**. Termine le dossier en cours et enregistre tes réglages avant l’installation. Le correctif ne modifie ni les données utilisateur ni les exports.
+La recherche en arrière-plan reste facultative. Le logiciel propose **Installer maintenant** ou **Plus tard**. Si tu travailles en 0.4.8 ou 0.4.9, enregistre les corrections en cours et le brouillon avant l’installation. Ouvre le logiciel sans reprendre ce brouillon pour lancer la mise à jour. Le correctif ne modifie ni les données utilisateur ni les exports.
 
-## Reprendre un mois · version 0.4.9
+## Reprendre un mois · version 0.4.10
 
 Termine et exporte le travail ouvert dans les versions antérieures à 0.4.8 avant de les fermer. Elles ne créent pas de brouillon.
 
@@ -22,11 +22,19 @@ Les imports et corrections confirmés sont enregistrés automatiquement. Termine
 
 Les brouillons contiennent des données de paie que G2S ne chiffre pas. Réserve ce dossier aux personnes autorisées. La validation du mois après export retire le brouillon actif et conserve les marges dans l’historique. Aucun fichier de travail n’est transmis au dépôt de mise à jour.
 
-## Corrections groupées et secteurs
+## Clients et secteurs
+
+Vérifie le mois de la revue. Dans **Clients et marchés → Créer ou affecter un client**, choisis le nom à afficher et coche ses sites. Les propositions attendent ta confirmation. Dans **Secteurs**, un seul libellé identifie chaque secteur. Les affectations des mois précédents restent intactes. Les comparaisons suivent le code du site.
+
+Dans **Répartition et exclusions**, tu peux transférer les heures, les coûts et le chiffre d’affaires HT vers plusieurs sites. Le total des parts doit atteindre 100 %. Tu peux adapter les parts d’un agent et limiter un changement à un mois. Pour deux payeurs, tu peux choisir des destinations distinctes ou un client commun. Vérifie les pièces reçues après la création d’une règle et les destinations sans CA positif.
+
+Si tu coches **Site non inclus**, les heures sont réparties au prorata sur les autres sites de chaque agent. Traite les agents sans autre site et les pièces encore à affecter dans **Corrections**.
+
+## Corrections et agents
+
+Clique sur une alerte pour voir les actions possibles. **Actions par motif** enregistre tes préférences. Confirme les décisions avant de quitter. Dans **Agents et coûts**, ajoute un agent sans heures et répartis son coût par pourcentage. Si tu reprends sa fiche, le montant du nouveau mois est à saisir. Le contrôle interne permet de retrouver les coûts écartés. Leurs motifs individuels sont absents des exports.
 
 Filtre les lignes par motif, par exemple **Montant atypique**. Utilise **Tout sélectionner** ou les touches Ctrl et Maj, puis **Valider la sélection**. Vérifie le résumé avant confirmation. Toute décision qui demande encore une affectation ou un montant reste individuelle.
-
-Dans **Secteurs**, choisis le mois d’effet et crée le secteur avec son responsable. Sélectionne les sites à affecter et choisis le mois seul ou une reconduction pour les mois suivants. Le tableau de bord et la revue PDF présentent les résultats par secteur. Le classeur détaillé permet également de filtrer par chef de secteur.
 
 ## Rapprochements et exclusions
 
@@ -34,7 +42,7 @@ Dans **Imports du mois**, clique sur **Activer les exclusions** et choisis le fi
 
 Les comptes de test et les fiches génériques numérotées sont écartés automatiquement. Une fois la prépaie et le fichier Sage chargés, le logiciel écarte aussi les agents dont le coût est explicitement nul et qui n’ont aucune heure sur site. Les coûts vides et les autres cas à contrôler restent dans **Corrections**. Les totaux affichés après import tiennent compte de ces exclusions.
 
-Lorsque les matricules numériques diffèrent uniquement par des zéros en tête, le rapprochement est automatique si le nom et le prénom concordent sans ambiguïté. Pour des numéros différents, vérifie les suggestions dans **Corrections → Agents**. Les contrôles sont relancés à chaque remplacement de fichier. L’historique des mois validés reste inchangé.
+Lorsque les matricules numériques diffèrent uniquement par des zéros en tête, le rapprochement est automatique si le nom et le prénom concordent sans ambiguïté. Pour des numéros différents, vérifie les suggestions dans **Corrections → Agents**. Tu peux confirmer une correspondance dans **Alertes des imports**. Le logiciel réutilise alors l’identité Sage si les deux matricules et les deux identités correspondent toujours. Les contrôles sont relancés à chaque remplacement de fichier. L’historique des mois validés reste inchangé.
 
 ## Import Sage
 
@@ -48,9 +56,19 @@ Dépose la prépaie COMÈTE, la facturation puis le fichier Sage Excel ou CSV du
 
 Dans **Corrections → Agents**, recherche un nom, un prénom ou un matricule. Décoche **À vérifier uniquement** pour retrouver un agent déjà traité. En cas de coût sans heures ou d’heures sans coût, ouvre la fiche pour affecter les lignes à un agent, les classer dans **Autres coûts** ou les supprimer de l’analyse. Les deux dernières décisions sont réversibles pour le dossier en cours. Les fichiers d’origine restent intacts.
 
-**Autres coûts** conserve séparément les coûts ou les heures sans affectation. Aucun salaire n’est estimé pour les heures seules. Ces lignes sont exclues de la marge des sites. Remplacer la prépaie ou le fichier Sage réinitialise les rapprochements et ces choix.
+**Autres coûts** conserve séparément les coûts ou les heures sans affectation. Aucun salaire n’est estimé pour les heures seules. Ces lignes sont exclues de la marge des sites. Remplacer la prépaie ou le fichier Sage relance les contrôles du mois. Les correspondances explicitement mémorisées sont conservées.
 
 Le classeur Excel détaillé est nominatif et confidentiel. Le filtre **Rubrique** permet de retrouver le détail des agents par site et les lignes hors marge. Le PDF mensuel présente les résultats sans identité d’agent. L’historique des résultats conserve uniquement la période, le code site, la marge et le taux.
+
+## Plannings
+
+Ouvre **Plannings → Ouvrir ou reprendre le contrôle** puis importe la prépaie collective COMÈTE avec les horaires détaillés. Tu peux lancer cette revue indépendamment de la rentabilité. **Affecter les sites** ouvre les secteurs du mois, même si aucun fichier de facturation ou de coût n’a été importé.
+
+Vérifie les **Seuils** de suivi interne et les **Exceptions** par agent. Les alertes portent notamment sur les cumuls de travail, les enchaînements, les repos, les trajets, les nuits, les formations et les écarts de lecture. Les agents réels sont contrôlés, y compris ceux écartés de la rentabilité. Les profils tests et génériques sont retirés. Vérifie les lectures incomplètes, les premiers jours sans mois précédent et les affectations à plusieurs secteurs.
+
+Après traitement de tous les cas, **Finaliser • PDF et Excel** génère un PDF par sections et un Excel filtrable. Seules les anomalies confirmées figurent dans les rapports. Ces deux documents sont nominatifs et confidentiels. Une même référence dans plusieurs secteurs désigne une seule anomalie.
+
+Le dossier de travail privé contient aussi les réglages, les correspondances enregistrées et les brouillons de planning. À la clôture du planning, le brouillon correspondant est retiré. Les créneaux utiles du dernier mois finalisé, indexés sans nom en clair, permettent le contrôle des enchaînements entre deux mois. Le guide LIRE-MOI.txt du logiciel détaille les réglages et fichiers de travail.
 
 ## Publication
 
