@@ -1,7 +1,7 @@
 {
   "produit": "G2S-Rentabilite-Windows-x64",
-  "version": "0.4.4",
-  "taille": 376832,
-  "sha256": "7e3d9383056b8055601d5fd2aec292ae333adc1e70ced0a242e2fae60b7fc462",
-  "nouveautes": "Import des bulletins Sage en PDF texte et contrôle des rubriques de congés payés, de départ à la retraite, de licenciement et de délégation. Rapprochement des montants exclus de la marge avec le coût employeur."
+  "version": "0.4.5",
+  "taille": 422912,
+  "sha256": "69f7454a045fbbc3418f38d1b70da578bb4a439c94915369fdfc2a4e50c13d08",
+  "nouveautes": "Retour au coût employeur intégral du fichier Sage Excel ou CSV. Affichage et recherche par nom, prénom et matricule. Agents sans correspondance entre COMÈTE et Sage : affecter à un agent, supprimer de l’analyse ou classer dans « Autres coûts ». Détail par agent dans Excel."
 }

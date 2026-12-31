@@ -4,17 +4,21 @@ Ce dépôt distribue les mises à jour de l’application Windows x64. Il contie
 
 ## Sur le PC
 
-Depuis les versions 0.4, 0.4.1 ou 0.4.2, ferme G2S puis ouvre le [correctif Windows 0.4.4](https://github.com/shannonmchugh1-lgtm/G2S-Rentabilite/raw/refs/heads/main/windows/G2S-Mise-a-jour-0.4.4.exe). Si le sélecteur apparaît, choisis le fichier G2S-Rentabilite.exe du dossier habituel. Tu peux conserver ton raccourci.
+Depuis les versions 0.4, 0.4.1 ou 0.4.2, ferme G2S puis ouvre le [correctif Windows 0.4.5](https://github.com/shannonmchugh1-lgtm/G2S-Rentabilite/raw/refs/heads/main/windows/G2S-Mise-a-jour-0.4.5.exe). Si le sélecteur apparaît, choisis le fichier G2S-Rentabilite.exe du dossier habituel. Tu peux conserver ton raccourci.
 
 À partir de la version 0.4.3, ouvre **Mises à jour** en bas à gauche. Aucun compte GitHub ni mot de passe n’est nécessaire.
 
 La recherche en arrière-plan reste facultative. Le logiciel propose **Installer maintenant** ou **Plus tard**. Termine le dossier en cours et enregistre tes réglages avant l’installation. Le correctif ne modifie ni les données utilisateur ni les exports.
 
-## Bulletins de paie · version 0.4.4
+## Agents et coût employeur · version 0.4.5
 
-Dépose le PDF texte collectif du mois ou sélectionne tous les bulletins ensemble dans la troisième zone. Vérifie le nombre de bulletins, la période et le montant employeur dans l’aperçu. Contrôle les rubriques du premier import avec les pièces d’origine, les mises en page pouvant varier. Les scans nécessitent un nouvel export en PDF texte.
+Dépose la prépaie COMÈTE, la facturation puis le fichier Sage Excel ou CSV du même mois. Le logiciel reprend le coût employeur final du tableur, sans déduction de rubriques de paie. Les noms et prénoms proviennent de la prépaie ou des colonnes facultatives du tableur.
 
-Sous **Corrections → Autres · hors marge**, les deux mouvements de congés payés sont additionnés avec leur signe. Le solde des congés, les indemnités de départ à la retraite et de licenciement et les montants de délégation sont retirés avant répartition. Les charges patronales ne sont pas estimées par rubrique. Les bulletins et les corrections individuelles restent sur le poste. Les rapports présentent uniquement les totaux de ces rubriques.
+Dans **Corrections → Agents**, recherche un nom, un prénom ou un matricule. Décoche **À vérifier uniquement** pour retrouver un agent déjà traité. En cas de coût sans heures ou d’heures sans coût, ouvre la fiche pour affecter les lignes à un agent, les classer dans **Autres coûts** ou les supprimer de l’analyse. Les deux dernières décisions sont réversibles pour le dossier en cours. Les fichiers d’origine restent intacts.
+
+**Autres coûts** conserve séparément les coûts ou les heures sans affectation. Aucun salaire n’est estimé pour les heures seules. Ces lignes sont exclues de la marge des sites. Remplacer la prépaie ou le fichier Sage réinitialise les rapprochements et ces choix.
+
+Le classeur Excel détaillé est nominatif et confidentiel. Le filtre **Rubrique** permet de retrouver le détail des agents par site et les lignes hors marge. Le PDF mensuel présente les résultats sans identité d’agent. L’historique des résultats conserve uniquement la période, le code site, la marge et le taux.
 
 ## Publication
 
