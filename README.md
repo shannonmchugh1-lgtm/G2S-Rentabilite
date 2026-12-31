@@ -4,11 +4,17 @@ Ce dépôt distribue les mises à jour de l’application Windows x64. Il contie
 
 ## Sur le PC
 
-Depuis les versions 0.4, 0.4.1 ou 0.4.2, ferme G2S puis ouvre le [correctif Windows 0.4.3](https://github.com/shannonmchugh1-lgtm/G2S-Rentabilite/raw/refs/heads/main/windows/G2S-Mise-a-jour-0.4.3.exe). Si le sélecteur apparaît, choisis le fichier G2S-Rentabilite.exe du dossier habituel. Tu peux conserver ton raccourci.
+Depuis les versions 0.4, 0.4.1 ou 0.4.2, ferme G2S puis ouvre le [correctif Windows 0.4.4](https://github.com/shannonmchugh1-lgtm/G2S-Rentabilite/raw/refs/heads/main/windows/G2S-Mise-a-jour-0.4.4.exe). Si le sélecteur apparaît, choisis le fichier G2S-Rentabilite.exe du dossier habituel. Tu peux conserver ton raccourci.
 
 À partir de la version 0.4.3, ouvre **Mises à jour** en bas à gauche. Aucun compte GitHub ni mot de passe n’est nécessaire.
 
 La recherche en arrière-plan reste facultative. Le logiciel propose **Installer maintenant** ou **Plus tard**. Termine le dossier en cours et enregistre tes réglages avant l’installation. Le correctif ne modifie ni les données utilisateur ni les exports.
+
+## Bulletins de paie · version 0.4.4
+
+Dépose le PDF texte collectif du mois ou sélectionne tous les bulletins ensemble dans la troisième zone. Vérifie le nombre de bulletins, la période et le montant employeur dans l’aperçu. Contrôle les rubriques du premier import avec les pièces d’origine, les mises en page pouvant varier. Les scans nécessitent un nouvel export en PDF texte.
+
+Sous **Corrections → Autres · hors marge**, les deux mouvements de congés payés sont additionnés avec leur signe. Le solde des congés, les indemnités de départ à la retraite et de licenciement et les montants de délégation sont retirés avant répartition. Les charges patronales ne sont pas estimées par rubrique. Les bulletins et les corrections individuelles restent sur le poste. Les rapports présentent uniquement les totaux de ces rubriques.
 
 ## Publication
 
