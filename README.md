@@ -4,15 +4,17 @@ Ce dépôt distribue les mises à jour de l’application Windows x64. Il contie
 
 ## Sur le PC
 
-Depuis les versions 0.4, 0.4.1 ou 0.4.2, ferme G2S puis ouvre le [correctif Windows 0.4.8](https://github.com/shannonmchugh1-lgtm/G2S-Rentabilite/raw/refs/heads/main/windows/G2S-Mise-a-jour-0.4.8.exe). Si le sélecteur apparaît, choisis le fichier G2S-Rentabilite.exe du dossier habituel. Tu peux conserver ton raccourci.
+Depuis les versions 0.4, 0.4.1 ou 0.4.2, ferme G2S puis ouvre le [correctif Windows 0.4.9](https://github.com/shannonmchugh1-lgtm/G2S-Rentabilite/raw/refs/heads/main/windows/G2S-Mise-a-jour-0.4.9.exe). Si le sélecteur apparaît, choisis le fichier G2S-Rentabilite.exe du dossier habituel. Tu peux conserver ton raccourci.
 
 À partir de la version 0.4.3, ouvre **Mises à jour** en bas à gauche. Aucun compte GitHub ni mot de passe n’est nécessaire.
 
 La recherche en arrière-plan reste facultative. Le logiciel propose **Installer maintenant** ou **Plus tard**. Termine le dossier en cours et enregistre tes réglages avant l’installation. Le correctif ne modifie ni les données utilisateur ni les exports.
 
-## Reprendre un mois · version 0.4.8
+## Reprendre un mois · version 0.4.9
 
-Installe le programme dans un dossier local sur chacun des deux PC. Termine et exporte le travail ouvert dans les versions antérieures à 0.4.8 avant de les fermer. Elles ne créent pas de brouillon.
+Termine et exporte le travail ouvert dans les versions antérieures à 0.4.8 avant de les fermer. Elles ne créent pas de brouillon.
+
+Si le dossier complet de G2S est sur le Bureau synchronisé, sélectionne **Toujours conserver sur cet appareil** pour ce dossier sur les deux PC. Attends que tous les fichiers soient disponibles. Installe la mise à jour sur un seul ordinateur puis attends la fin de la synchronisation avant d’ouvrir G2S sur l’autre. Si tu as deux copies indépendantes du programme, mets-les à jour séparément.
 
 Dans **Sauvegardes → Choisir un dossier…**, sélectionne un emplacement privé sur le premier PC. Le logiciel crée un dossier **G2S-Travail** avec les brouillons, les résultats validés et les réglages. Si tu choisis OneDrive, attends la fin de la synchronisation, puis sélectionne ce même dossier sur le deuxième PC. Les données de départ restent sur le premier PC.
 
