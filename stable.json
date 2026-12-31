@@ -1,7 +1,7 @@
 {
   "produit": "G2S-Rentabilite-Windows-x64",
-  "version": "0.4.6",
-  "taille": 435712,
-  "sha256": "8455e6d2982122a9309cb450597d94552bc7bab1343eebc97d23d1cf34a3b0de",
-  "nouveautes": "Les coûts employeur manquants dans Sage sont signalés dans Corrections. Ils ne bloquent plus l’import et ne sont pas assimilés à un coût nul. Si la période manque dans le tableau, le logiciel peut proposer le mois à partir du nom du fichier. Vérifie le mois avant de confirmer."
+  "version": "0.4.7",
+  "taille": 454144,
+  "sha256": "7fd0e04871ab23e202290e30e05a791237fa6b7098135503e140a80118581c17",
+  "nouveautes": "Rapprochement automatique des matricules qui diffèrent par des zéros initiaux si le nom et le prénom concordent sans ambiguïté. Les agents sans heures sur site et avec un coût employeur nul sont retirés automatiquement. Les coûts vides restent à vérifier. Dans Imports du mois, clique sur « Activer les exclusions » avant la première prépaie pour appliquer ta liste privée sur ce PC."
 }

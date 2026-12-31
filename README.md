@@ -4,13 +4,21 @@ Ce dépôt distribue les mises à jour de l’application Windows x64. Il contie
 
 ## Sur le PC
 
-Depuis les versions 0.4, 0.4.1 ou 0.4.2, ferme G2S puis ouvre le [correctif Windows 0.4.6](https://github.com/shannonmchugh1-lgtm/G2S-Rentabilite/raw/refs/heads/main/windows/G2S-Mise-a-jour-0.4.6.exe). Si le sélecteur apparaît, choisis le fichier G2S-Rentabilite.exe du dossier habituel. Tu peux conserver ton raccourci.
+Depuis les versions 0.4, 0.4.1 ou 0.4.2, ferme G2S puis ouvre le [correctif Windows 0.4.7](https://github.com/shannonmchugh1-lgtm/G2S-Rentabilite/raw/refs/heads/main/windows/G2S-Mise-a-jour-0.4.7.exe). Si le sélecteur apparaît, choisis le fichier G2S-Rentabilite.exe du dossier habituel. Tu peux conserver ton raccourci.
 
 À partir de la version 0.4.3, ouvre **Mises à jour** en bas à gauche. Aucun compte GitHub ni mot de passe n’est nécessaire.
 
 La recherche en arrière-plan reste facultative. Le logiciel propose **Installer maintenant** ou **Plus tard**. Termine le dossier en cours et enregistre tes réglages avant l’installation. Le correctif ne modifie ni les données utilisateur ni les exports.
 
-## Import Sage · version 0.4.6
+## Rapprochements et exclusions · version 0.4.7
+
+Dans **Imports du mois**, clique sur **Activer les exclusions** et choisis le fichier privé G2S-Exclusions.json avant de charger la prépaie ou les coûts Sage. Le bandeau **Liste privée active** confirme que la règle sera appliquée sur ce PC les mois suivants. Cette liste reste confidentielle et est distribuée séparément du logiciel.
+
+Les comptes de test et les fiches génériques numérotées sont écartés automatiquement. Une fois la prépaie et le fichier Sage chargés, le logiciel écarte aussi les agents dont le coût est explicitement nul et qui n’ont aucune heure sur site. Les coûts vides et les autres cas à contrôler restent dans **Corrections**. Les totaux affichés après import tiennent compte de ces exclusions.
+
+Lorsque les matricules numériques diffèrent uniquement par des zéros en tête, le rapprochement est automatique si le nom et le prénom concordent sans ambiguïté. Pour des numéros différents, vérifie les suggestions dans **Corrections → Agents**. Les contrôles sont relancés à chaque remplacement de fichier. L’historique des mois validés reste inchangé.
+
+## Import Sage
 
 Une cellule vide dans la colonne du coût employeur ne bloque plus l’import. L’aperçu indique les lignes à vérifier et le total des montants disponibles. Les zéros saisis dans le fichier restent distincts des coûts inconnus. Si la période de paie manque, un mois écrit en toutes lettres avec son année dans le nom du fichier peut être proposé. Confirme la période avant d’importer.
 
