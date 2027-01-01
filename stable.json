@@ -1,7 +1,7 @@
 {
   "produit": "G2S-Rentabilite-Windows-x64",
-  "version": "0.4.16",
-  "taille": 858112,
-  "sha256": "afd1ef3f84c03c30fe39b0a30630f6ce85abe9499cb874046bc9df0c3e61f3c1",
-  "nouveautes": "Le menu Plannings devient Anomalies. À côté du secteur, confirme les constats de la ligne ou écarte l’agent dès ce mois et pour les suivants. « Écarter pour ce mois » reste disponible. Chaque agent compte une seule fois par mois et par secteur concerné, quel que soit le nombre de motifs. Les anciens Excel restent utilisables depuis Bilans par secteur."
+  "version": "0.4.17",
+  "taille": 989696,
+  "sha256": "412b36fbdb75eeb538612cdbdab48f7bfae91c401c25eda43cdb057a85141ea1",
+  "nouveautes": "Analyse des marges sur le PC après les corrections. Retrouve les variations en euros, le détail des heures et coûts, les simulations, le suivi et la synthèse PDF. Reprends tes anciens Excel G2S pour les comparaisons. Après validation, le dossier de travail conserve aussi les données individuelles. Réserve son accès aux personnes autorisées, y compris sur OneDrive."
 }
