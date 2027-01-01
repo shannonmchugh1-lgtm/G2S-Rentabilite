@@ -4,13 +4,13 @@ Ce dépôt distribue les mises à jour de l’application Windows x64. Il contie
 
 ## Sur le PC
 
-Depuis les versions 0.4, 0.4.1 ou 0.4.2, ferme G2S puis ouvre le [correctif Windows 0.4.15](https://github.com/shannonmchugh1-lgtm/G2S-Rentabilite/raw/refs/heads/main/windows/G2S-Mise-a-jour-0.4.15.exe). Si le sélecteur apparaît, choisis le fichier G2S-Rentabilite.exe du dossier habituel. Tu peux conserver ton raccourci.
+Depuis les versions 0.4, 0.4.1 ou 0.4.2, ferme G2S puis ouvre le [correctif Windows 0.4.16](https://github.com/shannonmchugh1-lgtm/G2S-Rentabilite/raw/refs/heads/main/windows/G2S-Mise-a-jour-0.4.16.exe). Si le sélecteur apparaît, choisis le fichier G2S-Rentabilite.exe du dossier habituel. Tu peux conserver ton raccourci.
 
 À partir de la version 0.4.3, ouvre **Mises à jour** en bas à gauche. Aucun compte GitHub ni mot de passe n’est nécessaire.
 
-La recherche en arrière-plan reste facultative. Le logiciel propose **Installer maintenant** ou **Plus tard**. Si tu travailles avec une version de 0.4.8 à 0.4.14, enregistre les corrections en cours et le brouillon avant l’installation. Ouvre le logiciel sans reprendre ce brouillon pour lancer la mise à jour. Le correctif ne modifie ni les données utilisateur ni les exports.
+La recherche en arrière-plan reste facultative. Le logiciel propose **Installer maintenant** ou **Plus tard**. Si tu travailles avec une version de 0.4.8 à 0.4.15, enregistre les corrections en cours et le brouillon avant l’installation. Ouvre le logiciel sans reprendre ce brouillon pour lancer la mise à jour. Le correctif ne modifie ni les données utilisateur ni les exports.
 
-## Reprendre un mois · version 0.4.15
+## Reprendre un mois · version 0.4.16
 
 Termine et exporte le travail ouvert dans les versions antérieures à 0.4.8 avant de les fermer. Elles ne créent pas de brouillon.
 
@@ -66,49 +66,46 @@ Dans **Corrections → Agents**, recherche un nom, un prénom ou un matricule. D
 
 Le classeur Excel détaillé est nominatif et confidentiel. Le filtre **Rubrique** permet de retrouver le détail des agents par site et les lignes hors marge. Le PDF mensuel présente les résultats sans identité d’agent. L’historique des résultats conserve uniquement la période, le code site, la marge et le taux.
 
-## Plannings
+## Anomalies
 
-Ouvre **Plannings → Ouvrir ou reprendre le contrôle** puis importe la prépaie collective COMÈTE avec les horaires détaillés. Tu peux lancer cette revue indépendamment de la rentabilité. **Affecter les sites** ouvre les secteurs du mois, même si aucun fichier de facturation ou de coût n’a été importé.
+Dans **Anomalies → Ouvrir ou reprendre le contrôle**, importe la prépaie collective COMÈTE avec les horaires détaillés. Tu peux examiner les anomalies indépendamment de la rentabilité. **Affecter les sites** ouvre les secteurs du mois, même si tu n’as importé ni la facturation ni le coût employeur.
 
-### Anomalies par agent
+### Traiter les anomalies par agent
 
-Le filtre **À revoir** regroupe les anomalies à traiter sous le nom de chaque agent. Clique sur le nom pour déplier ou replier les détails. Double-clique sur une anomalie pour l’examiner. **Tous les agents** permet aussi de retrouver les personnes contrôlées sans anomalie.
+Le filtre **À revoir** regroupe sous chaque nom les constats à traiter. Clique sur le nom pour les déplier. Double-clique sur un constat pour l’examiner. **Tous les agents** permet aussi de voir les personnes contrôlées sans anomalie.
 
-Pour retirer un ou plusieurs agents de l’ensemble des contrôles de planning, sélectionne leurs noms avec Ctrl ou Maj, clique sur **Marquer non concerné** et confirme les cases cochées. Pour les réintégrer, ouvre le mois de reprise, clique sur **Agents non concernés**, décoche les noms et confirme. Le choix reste valable à compter du mois ouvert et jusqu’au prochain changement prévu.
+Deux boutons figurent juste après le secteur. Ils concernent uniquement l’agent de la ligne, même si tu as sélectionné d’autres noms.
 
-Les personnes écartées ne figurent plus dans les anomalies ni dans les rapports de planning. Les données de rentabilité, les mois antérieurs et les rapports déjà produits restent intacts. Le dossier de travail privé conserve les noms, matricules et dates de ces choix. Le logiciel vérifie le matricule et l’identité COMÈTE pour réutiliser une décision.
+- **Anomalie confirmée** sur la ligne de l’agent confirme tous ses constats à traiter ou en attente. Sur une ligne de détail, seul le constat choisi est confirmé. La décision est enregistrée immédiatement. Un récapitulatif s’ouvre si des secteurs manquent ou si des filtres masquent des lignes à confirmer.
+- **Écarter cet agent** retire la personne de tous les contrôles du mois ouvert et des mois suivants après confirmation. Ce choix remplace les changements à venir pour cet agent. Pour le réintégrer, ouvre la revue du mois de reprise, clique sur **Agents écartés**, décoche son nom et confirme.
 
-### Écarter les anomalies pour le mois ouvert
+### Traiter plusieurs agents à la fois
 
-Dans **Plannings**, sélectionne un ou plusieurs noms avec Ctrl ou Maj et clique sur **Écarter pour ce mois**. Vérifie le mois de la revue et les anomalies à traiter ou en attente, tous motifs confondus, même si les filtres en masquaient certaines. Une case permet d’inclure aussi les anomalies déjà confirmées. Confirme une seule fois, même sans secteur attribué.
+Sélectionne les noms avec Ctrl ou Maj puis utilise les commandes au-dessus du tableau. Pour une confirmation, vérifie le récapitulatif et attribue les secteurs manquants si nécessaire. Les secteurs et commentaires existants sont conservés. Les exceptions et les constats déjà écartés restent inchangés. Pour écarter durablement plusieurs personnes, utilise **Écarter ces agents pour les mois suivants** et confirme les cases cochées.
 
-Retrouve les lignes avec le filtre **Écartée**. Avant la clôture, double-clique sur une ligne et choisis **À traiter** pour la rouvrir. Les anomalies écartées sont absentes des rapports de planning. Les agents sont de nouveau contrôlés le mois suivant. **Marquer non concerné** reste réservé aux exclusions durables.
+**Écarter pour ce mois** s’applique uniquement à la revue ouverte. Vérifie le récapitulatif, y compris les motifs masqués par les filtres. Une case permet d’inclure aussi les constats déjà confirmés. Sans cette case, les confirmations restent au bilan. Aucun secteur n’est nécessaire pour écarter les constats. Les agents sont de nouveau contrôlés le mois suivant.
 
-### Tout valider pour un ou plusieurs agents
-
-Sélectionne le nom d’un agent, ou plusieurs noms avec Ctrl ou Maj, puis clique sur **Tout valider**. Le nombre entre parenthèses comprend toutes les anomalies à traiter ou en attente de ces agents pour le mois ouvert. Le récapitulatif signale celles qui étaient masquées par les filtres. Les anomalies écartées, les exceptions et les agents non concernés restent exclus.
-
-Vérifie les lignes du récapitulatif. Les secteurs et commentaires existants sont conservés. Si des secteurs manquent, coche les destinataires et affecte-les aux lignes de ton choix ou à toutes les lignes restantes. Confirme une seule fois pour enregistrer l’ensemble. **Annuler** ferme le récapitulatif sans changer les décisions.
-
-Pour confirmer seulement certaines anomalies de motifs différents, sélectionne leurs lignes de détail avec Ctrl ou Maj et utilise **Valider la sélection**. Pour traiter plusieurs anomalies du même motif, filtre par motif et clique sur **Sélectionner les anomalies**, puis sur **Traiter la sélection**.
+Tu peux rouvrir un constat avant la clôture. Choisis le filtre **Écartée** ou **Confirmée**, double-clique sur la ligne de détail et choisis **À traiter**. Pour traiter plusieurs constats du même motif, sélectionne-les puis clique sur **Traiter la sélection**. Les mois précédents, les rapports déjà produits et la rentabilité restent intacts.
 
 ### Seuils et rapports
 
 Vérifie les **Seuils** de suivi interne et les **Exceptions** par agent. Les alertes portent notamment sur les cumuls de travail, les enchaînements, les repos, les trajets, les nuits, les formations et les écarts de lecture. Les agents réels sont contrôlés, y compris ceux écartés de la rentabilité. Les profils tests et génériques sont retirés. Vérifie les lectures incomplètes, les premiers jours sans mois précédent et les affectations à plusieurs secteurs.
 
-Après traitement de tous les cas, **Finaliser • PDF et Excel** génère un PDF par sections et un Excel filtrable. Seules les anomalies confirmées figurent dans les rapports. Ces deux documents sont nominatifs et confidentiels. Une même référence dans plusieurs secteurs désigne une seule anomalie.
+Après traitement de tous les cas, **Finaliser • PDF et Excel** génère un PDF par sections et un Excel filtrable. Seules les anomalies confirmées figurent dans les rapports. Ces deux documents sont nominatifs et confidentiels. La référence d’un agent reste identique pour tous ses constats dans un même rapport.
 
-Le dossier de travail privé contient aussi les réglages, les correspondances enregistrées et les brouillons de planning. À la clôture du planning, le brouillon correspondant est retiré. Les créneaux utiles du dernier mois finalisé, indexés sans nom en clair, permettent le contrôle des enchaînements entre deux mois. Le guide LIRE-MOI.txt du logiciel détaille les réglages et fichiers de travail.
+Le dossier de travail privé contient aussi les réglages, les correspondances enregistrées et les brouillons d’anomalies. Le dossier conserve les choix d’exclusion durable par matricule et identité COMÈTE, ainsi que leur date d’effet. À la clôture de la revue, le brouillon correspondant est retiré. Les créneaux utiles du dernier mois finalisé, indexés sans nom en clair, permettent le contrôle des enchaînements entre deux mois. Le guide LIRE-MOI.txt du logiciel détaille les réglages et fichiers de travail.
 
 ### Bilans par secteur
 
-Le PDF de planning commence par les indicateurs du mois et un graphique annuel. Une anomalie confirmée compte une fois dans chaque secteur destinataire. Le total général compte chaque référence une seule fois. La part du CA concerné rapporte le CA net HT des sites touchés par au moins une anomalie confirmée au CA net HT du secteur. Chaque site compte une seule fois dans son secteur de facturation. La fréquence indique le nombre de cas confirmés pour 10 000 € de CA net HT.
+Le PDF des anomalies commence par les indicateurs du mois et un graphique annuel. **Un agent ayant un ou plusieurs constats confirmés compte pour une seule anomalie dans le total mensuel et une seule dans chaque secteur destinataire.** Un agent peut donc apparaître dans deux secteurs sans doubler le total. Le PDF regroupe ses motifs et l’Excel conserve le détail filtrable par agent et par constat. La part du CA concerné rapporte le CA net HT des sites touchés par au moins une anomalie confirmée au CA net HT du secteur. Chaque site compte une seule fois dans son secteur de facturation. La fréquence indique le nombre d’agents concernés pour 10 000 € de CA net HT.
 
-À la clôture, le logiciel utilise la facturation contrôlée du même mois si elle est ouverte. Tu peux aussi choisir un Excel G2S de rentabilité complet pour ce mois. En cas de CA manquant ou non positif, le nombre de cas reste disponible. Un tiret indique une valeur indisponible.
+À la clôture, le logiciel utilise la facturation contrôlée du même mois si elle est ouverte. Tu peux aussi choisir un Excel G2S de rentabilité complet pour ce mois. En cas de CA manquant ou non positif, le nombre d’agents concernés reste disponible. Un tiret indique une valeur indisponible.
 
 Les écarts comparent chaque mois au mois civil précédent, y compris janvier à décembre. La variation de la part de CA s’exprime en points. Les moyennes annuelles sont les moyennes des valeurs mensuelles disponibles de janvier au mois choisi, zéros inclus. Le PDF donne le nombre de mois utilisés pour chaque indicateur.
 
-Après les deux exports, le logiciel garde un bilan par mois dans le dossier de travail. Ces bilans regroupent les indicateurs par secteur et au global, sans identités d’agents ni montants de CA. Pour compléter l’année, ouvre **Plannings → Bilans par secteur → Reprendre un Excel de planning**. Choisis l’ancien classeur G2S-Plannings puis, pour les ratios, la revue de rentabilité correspondante. Vérifie les secteurs et les codes site pour la période concernée. Les anciens rapports peuvent manquer de détails sur les autres secteurs. Tu peux exporter la synthèse PDF actualisée sans le détail des agents ou retirer un bilan des comparaisons. Les rapports déjà produits et les marges restent intacts.
+Après les deux exports, le logiciel garde un bilan par mois dans le dossier de travail. Ces bilans regroupent les indicateurs par secteur et au global, sans identités d’agents ni montants de CA. Les anciens bilans comptaient les constats. Si le nombre d’agents ne peut pas en être déduit, le logiciel écarte ce chiffre et la fréquence des moyennes et des écarts. La part du CA reste comparable.
+
+Pour recalculer un bilan, ouvre **Anomalies → Bilans par secteur → Reprendre un Excel d’anomalies…**. Choisis le classeur G2S-Anomalies ou G2S-Plannings puis, pour les ratios, la revue de rentabilité correspondante. Les anciens Excel ne distinguent pas les homonymes. Si plusieurs agents portent le même nom, distingue-les dans la colonne Agent d’une copie avant la reprise. Vérifie les secteurs et les codes site pour la période concernée. Les anciens rapports peuvent manquer de détails sur les autres secteurs. Tu peux exporter la synthèse PDF actualisée sans le détail des agents ou retirer un bilan des comparaisons. Les rapports déjà produits et les marges restent intacts.
 
 ## Publication
 

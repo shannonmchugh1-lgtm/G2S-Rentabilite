@@ -1,7 +1,7 @@
 {
   "produit": "G2S-Rentabilite-Windows-x64",
-  "version": "0.4.15",
-  "taille": 822784,
-  "sha256": "fb8b83b961af4b6ec5f9463a7ec5f21ade7773f8c4d0ea46d4d616f4fdf40e69",
-  "nouveautes": "Le PDF de rentabilité affiche les noms des sites dans les classements en euros et en pourcentage, les détails et les comparaisons. Les noms longs ont plus de place. Si un nom manque, ouvre « Noms à compléter » dans Revue mensuelle. Les codes restent disponibles dans le logiciel et dans Excel."
+  "version": "0.4.16",
+  "taille": 858112,
+  "sha256": "afd1ef3f84c03c30fe39b0a30630f6ce85abe9499cb874046bc9df0c3e61f3c1",
+  "nouveautes": "Le menu Plannings devient Anomalies. À côté du secteur, confirme les constats de la ligne ou écarte l’agent dès ce mois et pour les suivants. « Écarter pour ce mois » reste disponible. Chaque agent compte une seule fois par mois et par secteur concerné, quel que soit le nombre de motifs. Les anciens Excel restent utilisables depuis Bilans par secteur."
 }
