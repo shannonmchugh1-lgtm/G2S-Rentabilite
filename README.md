@@ -4,13 +4,25 @@ Ce dépôt distribue les mises à jour de l’application Windows x64. Il contie
 
 ## Sur le PC
 
-Depuis les versions 0.4, 0.4.1 ou 0.4.2, ferme G2S puis ouvre le [correctif Windows 0.4.23](https://github.com/shannonmchugh1-lgtm/G2S-Rentabilite/raw/refs/heads/main/windows/G2S-Mise-a-jour-0.4.23.exe). Si le sélecteur apparaît, choisis le fichier G2S-Rentabilite.exe du dossier habituel. Tu peux conserver ton raccourci.
+Depuis les versions 0.4, 0.4.1 ou 0.4.2, ferme G2S puis ouvre le [correctif Windows 0.4.24](https://github.com/shannonmchugh1-lgtm/G2S-Rentabilite/raw/refs/heads/main/windows/G2S-Mise-a-jour-0.4.24.exe). Si le sélecteur apparaît, choisis le fichier G2S-Rentabilite.exe du dossier habituel. Tu peux conserver ton raccourci.
 
 À partir de la version 0.4.3, ouvre **Mises à jour** en bas à gauche. Aucun compte GitHub ni mot de passe n’est nécessaire.
 
-La recherche en arrière-plan reste facultative. Le logiciel propose **Installer maintenant** ou **Plus tard**. Si tu travailles avec une version de 0.4.8 à 0.4.22, enregistre les corrections en cours et le brouillon avant l’installation. Ouvre le logiciel sans reprendre ce brouillon pour lancer la mise à jour. Le correctif ne modifie ni les données utilisateur ni les exports.
+La recherche en arrière-plan reste facultative. Le logiciel propose **Installer maintenant** ou **Plus tard**. Si tu travailles avec une version de 0.4.8 à 0.4.23, enregistre les corrections en cours et le brouillon avant l’installation. Ouvre le logiciel sans reprendre ce brouillon pour lancer la mise à jour. Le correctif ne modifie ni les données utilisateur ni les exports.
 
-## Checklist des corrections de rentabilité · version 0.4.23
+## Rentabilité et anomalies · version 0.4.24
+
+- **Imports du mois** compare le fichier remplacé avec le nouveau. Les corrections compatibles sont conservées. Les répartitions recalculées et les points de checklist affectés sont présentés pour décision. Le dernier brouillon avant remplacement peut être rétabli.
+- **Corrections** rassemble les points à traiter par type et propose les vérifications liées à la ligne. Le clic droit permet d’ajouter une consigne ponctuelle ou récurrente. Le bouton **Valider et passer au suivant** respecte le filtre actif.
+- Les décisions comparables peuvent alimenter une règle dès la deuxième occurrence. Il faut approuver la règle puis confirmer son application chaque mois. Les commissions récurrentes paramétrées sont déduites automatiquement, une seule fois par marché, après les avoirs.
+- **Ctrl + F** recherche dans le mois ouvert et, sur demande, dans les archives. Le menu se replie avec la flèche. Les compteurs des corrections distinguent les blocages (B) des alertes (A).
+- Le tableau de bord propose des graphiques interactifs et une courbe de marge sur douze mois par site. Les pertes et les baisses importantes sont mises en évidence.
+- **PDF + Excel** réutilise le dernier dossier de la revue. Un échec partiel permet de relancer uniquement le document manquant. Dans **Historique**, la revue annuelle PDF devient disponible après validation de la période, de juin à décembre pour 2026.
+- **Anomalies** ajoute les motifs par secteur, le nombre d’agents concernés pour 100 contrôlés et les PDF par secteur. Un agent est compté une fois au global, même s’il travaille dans plusieurs secteurs. Les rapports par secteur peuvent contenir des noms. Le résumé annuel de rentabilité est anonyme.
+
+La recherche de pièces et les suggestions utilisent les informations conservées localement à la validation à partir de la version 0.4.24. Les anciennes archives restent en lecture seule. Les données manquantes ne sont pas estimées.
+
+## Checklist des corrections de rentabilité
 
 Dans **Corrections**, clique sur **Checklist** en haut à droite. Le nombre sur le bouton indique les vérifications restantes pour le mois de rentabilité ouvert. La fenêtre s’ouvre sur ce mois. Tu peux y sélectionner un autre mois sans changer tes imports. Clique sur **Fermer** ou appuie sur **Échap** pour retrouver la sélection et les filtres de la grille de corrections. La checklist est retirée du menu Suivi et reste indépendante des anomalies. Les consignes et les coches de la version 0.4.22 sont conservées.
 

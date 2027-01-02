@@ -1,7 +1,7 @@
 {
   "produit": "G2S-Rentabilite-Windows-x64",
-  "version": "0.4.23",
-  "taille": 1070592,
-  "sha256": "8e17e6a336af6c7baec4dc093f676c47ef74f1d9354187779702ae9bead94bf4",
-  "nouveautes": "Dans Corrections, clique sur « Checklist » en haut à droite pour ouvrir tes vérifications de rentabilité par agent et par client. Le bouton indique le nombre de points en attente. En fermant la fenêtre, tu retrouves tes filtres et ta sélection. Les consignes et les coches déjà enregistrées sont conservées. La checklist disparaît du menu Suivi."
+  "version": "0.4.24",
+  "taille": 1210880,
+  "sha256": "61c84e959a5facad461b49f2396d0099e552712d9794fd74c17dcd6a155a9a4e",
+  "nouveautes": "Retrouve les corrections compatibles après un nouvel import et reviens au brouillon précédent si nécessaire. Dans Corrections, ouvre Tout à traiter, la checklist liée ou les règles proposées. Configure les commissions récurrentes. Utilise Ctrl + F, les graphiques interactifs et les fiches sur 12 mois. Exporte le PDF et l’Excel en un clic et retrouve la revue annuelle dans Historique. Les anomalies incluent les motifs, les ratios pour 100 agents et un PDF par secteur."
 }
