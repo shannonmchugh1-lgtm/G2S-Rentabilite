@@ -4,13 +4,24 @@ Ce dépôt distribue les mises à jour de l’application Windows x64. Il contie
 
 ## Sur le PC
 
-Depuis les versions 0.4, 0.4.1 ou 0.4.2, ferme G2S puis ouvre le [correctif Windows 0.4.19](https://github.com/shannonmchugh1-lgtm/G2S-Rentabilite/raw/refs/heads/main/windows/G2S-Mise-a-jour-0.4.19.exe). Si le sélecteur apparaît, choisis le fichier G2S-Rentabilite.exe du dossier habituel. Tu peux conserver ton raccourci.
+Depuis les versions 0.4, 0.4.1 ou 0.4.2, ferme G2S puis ouvre le [correctif Windows 0.4.20](https://github.com/shannonmchugh1-lgtm/G2S-Rentabilite/raw/refs/heads/main/windows/G2S-Mise-a-jour-0.4.20.exe). Si le sélecteur apparaît, choisis le fichier G2S-Rentabilite.exe du dossier habituel. Tu peux conserver ton raccourci.
 
 À partir de la version 0.4.3, ouvre **Mises à jour** en bas à gauche. Aucun compte GitHub ni mot de passe n’est nécessaire.
 
-La recherche en arrière-plan reste facultative. Le logiciel propose **Installer maintenant** ou **Plus tard**. Si tu travailles avec une version de 0.4.8 à 0.4.18, enregistre les corrections en cours et le brouillon avant l’installation. Ouvre le logiciel sans reprendre ce brouillon pour lancer la mise à jour. Le correctif ne modifie ni les données utilisateur ni les exports.
+La recherche en arrière-plan reste facultative. Le logiciel propose **Installer maintenant** ou **Plus tard**. Si tu travailles avec une version de 0.4.8 à 0.4.19, enregistre les corrections en cours et le brouillon avant l’installation. Ouvre le logiciel sans reprendre ce brouillon pour lancer la mise à jour. Le correctif ne modifie ni les données utilisateur ni les exports.
 
-## Reprendre un mois · version 0.4.19
+## Calendriers et historique · version 0.4.20
+
+Dans **Suivi → Calendriers**, sélectionne une année et clique sur la ligne d’un mois pour commencer, reprendre le travail ou consulter les résultats. Les deux calendriers sont indépendants.
+
+- **Rentabilité** commence en juin 2026. La prépaie, la facturation et les coûts employeur ont chacun une colonne. Les corrections sont terminées quand la marge est calculable. Les alertes non bloquantes restent consultables. Les exports PDF et Excel sont suivis séparément. Une correction qui invalide les résultats remet les exports à Non. Un export réussi dans l’un des deux formats suffit pour valider.
+- **Anomalies** commence en novembre 2026. Le suivi indique l’import de la prépaie, le traitement des anomalies et l’export PDF. Le traitement passe à Oui dès qu’il ne reste aucun agent à traiter, y compris pour un mois sans anomalie.
+
+**Historique → Consulter** ouvre les résultats validés en lecture seule. Ouvre un site pour voir le détail des agents lorsque celui-ci a été conservé. Vérifie les exports avant de valider. Un mois validé ne peut plus être modifié, supprimé ou remplacé depuis le logiciel. Même si OneDrive resynchronise une ancienne copie, elle ne sera plus proposée comme brouillon pour ce mois dans le même dossier de travail.
+
+**N/D** indique une étape que les données ne permettent pas de vérifier. Les anciennes versions ne distinguaient pas les formats PDF et Excel. L’application suit les exports réussis sans rechercher les documents sur le disque.
+
+## Reprendre un mois
 
 Termine et exporte le travail ouvert dans les versions antérieures à 0.4.8 avant de les fermer. Elles ne créent pas de brouillon.
 
@@ -24,7 +35,7 @@ Les brouillons et les analyses archivées contiennent des données individuelles
 
 ## Analyse des marges
 
-Après les corrections, ouvre **Analyse des marges → Lancer l’analyse**. Les plus fortes variations en euros s’affichent en premier. Choisis une ligne pour voir l’effet des ventes, du volume d’heures et du coût horaire, les hypothèses à vérifier et les contrôles proposés. Le bouton **Reprendre Excel** accepte plusieurs revues G2S complètes. Vérifie les mois avant de confirmer un remplacement.
+Après les corrections, ouvre **Analyse des marges → Lancer l’analyse**. Les plus fortes variations en euros s’affichent en premier. Choisis une ligne pour voir l’effet des ventes, du volume d’heures et du coût horaire, les hypothèses à vérifier et les contrôles proposés. Le bouton **Reprendre Excel** accepte plusieurs revues G2S complètes. Les mois déjà en cours ou validés sont ignorés pour protéger leur contenu.
 
 L’assistant local compare les mois de la dernière année avec une activité proche. Il fonctionne sur le PC, sans clé, sans téléchargement de modèle et sans envoi des données. Faute de mois comparables, il s’en tient aux calculs disponibles. Les simulations n’affectent jamais les résultats comptables.
 

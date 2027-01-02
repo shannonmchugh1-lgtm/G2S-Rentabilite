@@ -1,7 +1,7 @@
 {
   "produit": "G2S-Rentabilite-Windows-x64",
-  "version": "0.4.19",
-  "taille": 1000448,
-  "sha256": "cabceff7bd17608074c5e2756d2fa08fbbdd750bacda4c2a3d0b07f5eb833ab1",
-  "nouveautes": "Dans Revue mensuelle, coche « Inclure le détail des sites et des agents dans le PDF » pour voir, sous chaque site, les noms, prénoms, heures et coûts affectés. Cette option est décochée par défaut et indépendante de l’analyse des marges. Les classements en euros et en pourcentage, les résultats par client et par secteur sont conservés. Le PDF nominatif est confidentiel."
+  "version": "0.4.20",
+  "taille": 1025536,
+  "sha256": "e1854bee07862c76d0819e0f4c2f19afc8fcefd50bde8de96f4abdf928e2e38a",
+  "nouveautes": "Dans Calendriers, clique sur un mois pour commencer, reprendre ou consulter. Rentabilité dès juin 2026 • trois imports, corrections, PDF, Excel et validation. Anomalies dès novembre 2026 • prépaie, traitement terminé et PDF. Les mois validés sont en lecture seule dans Historique et ne sont plus proposés en brouillon. N/D signale une étape non vérifiable dans les anciennes données."
 }
