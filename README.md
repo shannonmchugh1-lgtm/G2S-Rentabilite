@@ -4,13 +4,13 @@ Ce dépôt distribue les mises à jour de l’application Windows x64. Il contie
 
 ## Sur le PC
 
-Depuis les versions 0.4, 0.4.1 ou 0.4.2, ferme G2S puis ouvre le [correctif Windows 0.4.17](https://github.com/shannonmchugh1-lgtm/G2S-Rentabilite/raw/refs/heads/main/windows/G2S-Mise-a-jour-0.4.17.exe). Si le sélecteur apparaît, choisis le fichier G2S-Rentabilite.exe du dossier habituel. Tu peux conserver ton raccourci.
+Depuis les versions 0.4, 0.4.1 ou 0.4.2, ferme G2S puis ouvre le [correctif Windows 0.4.18](https://github.com/shannonmchugh1-lgtm/G2S-Rentabilite/raw/refs/heads/main/windows/G2S-Mise-a-jour-0.4.18.exe). Si le sélecteur apparaît, choisis le fichier G2S-Rentabilite.exe du dossier habituel. Tu peux conserver ton raccourci.
 
 À partir de la version 0.4.3, ouvre **Mises à jour** en bas à gauche. Aucun compte GitHub ni mot de passe n’est nécessaire.
 
-La recherche en arrière-plan reste facultative. Le logiciel propose **Installer maintenant** ou **Plus tard**. Si tu travailles avec une version de 0.4.8 à 0.4.16, enregistre les corrections en cours et le brouillon avant l’installation. Ouvre le logiciel sans reprendre ce brouillon pour lancer la mise à jour. Le correctif ne modifie ni les données utilisateur ni les exports.
+La recherche en arrière-plan reste facultative. Le logiciel propose **Installer maintenant** ou **Plus tard**. Si tu travailles avec une version de 0.4.8 à 0.4.17, enregistre les corrections en cours et le brouillon avant l’installation. Ouvre le logiciel sans reprendre ce brouillon pour lancer la mise à jour. Le correctif ne modifie ni les données utilisateur ni les exports.
 
-## Reprendre un mois · version 0.4.17
+## Reprendre un mois · version 0.4.18
 
 Termine et exporte le travail ouvert dans les versions antérieures à 0.4.8 avant de les fermer. Elles ne créent pas de brouillon.
 
@@ -28,7 +28,11 @@ Après les corrections, ouvre **Analyse des marges → Lancer l’analyse**. Les
 
 L’assistant local compare les mois de la dernière année avec une activité proche. Il fonctionne sur le PC, sans clé, sans téléchargement de modèle et sans envoi des données. Faute de mois comparables, il s’en tient aux calculs disponibles. Les simulations n’affectent jamais les résultats comptables.
 
-Le PDF du mois ouvert reprend les explications si l’analyse a été lancée après les dernières corrections. La validation après export conserve les indicateurs par site et les ventilations individuelles dans le dossier de travail. Les contrats datés et les actions enregistrées y restent disponibles. Les identités des agents et les notes de suivi sont exclues du PDF. L’Excel détaillé reste confidentiel. Si le dossier de travail est synchronisé, OneDrive synchronise aussi ces données.
+Dans **Revue mensuelle**, coche ou décoche **Inclure l’analyse des marges dans le PDF** avant de cliquer sur **Exporter le PDF**. Sans historique comparable, la case est décochée par défaut. Si tu as déjà lancé l’analyse et que le logiciel trouve une comparaison sur les douze derniers mois, il propose de l’inclure. Ton choix est mémorisé dans le brouillon du mois.
+
+La case cochée lance ou actualise l’analyse au moment de l’export. La décocher retire uniquement les pages d’analyse de ce PDF. Les résultats, les classements, les comparaisons habituelles et l’Excel restent disponibles. Tu peux conserver l’analyse à l’écran et produire les deux versions du PDF sous des noms distincts.
+
+La validation après export conserve les indicateurs par site et les ventilations individuelles dans le dossier de travail. Les contrats datés et les actions enregistrées y restent disponibles. Les identités des agents et les notes de suivi sont exclues du PDF. L’Excel détaillé reste confidentiel. Si le dossier de travail est synchronisé, OneDrive synchronise aussi ces données.
 
 ## Noms des sites dans le PDF de rentabilité
 

@@ -1,7 +1,7 @@
 {
   "produit": "G2S-Rentabilite-Windows-x64",
-  "version": "0.4.17",
-  "taille": 989696,
-  "sha256": "412b36fbdb75eeb538612cdbdab48f7bfae91c401c25eda43cdb057a85141ea1",
-  "nouveautes": "Analyse des marges sur le PC après les corrections. Retrouve les variations en euros, le détail des heures et coûts, les simulations, le suivi et la synthèse PDF. Reprends tes anciens Excel G2S pour les comparaisons. Après validation, le dossier de travail conserve aussi les données individuelles. Réserve son accès aux personnes autorisées, y compris sur OneDrive."
+  "version": "0.4.18",
+  "taille": 992256,
+  "sha256": "db04396e6897cf27285bd6ab8b81c869665f337b76c6ba998e0883b9a7f18965",
+  "nouveautes": "Dans Revue mensuelle, coche ou décoche « Inclure l’analyse des marges dans le PDF » avant l’export. La case est décochée par défaut sans historique comparable, même si tu as consulté l’analyse. Ton choix est conservé dans le brouillon du mois. Les classements et le fichier Excel restent inchangés."
 }
