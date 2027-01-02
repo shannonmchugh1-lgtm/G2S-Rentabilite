@@ -1,7 +1,7 @@
 {
   "produit": "G2S-Rentabilite-Windows-x64",
-  "version": "0.4.22",
-  "taille": 1065984,
-  "sha256": "cdeeb6aa8bf8a5ca91fb96ab360bf47b43d3d08353245c79737d3c2af9f6c079",
-  "nouveautes": "Suivi → Checklist • Ajoute tes vérifications récurrentes par agent ou par client. « Prise en compte » masque la ligne pour le mois choisi. Elle revient le mois suivant. Tu peux annuler un clic, modifier la liste ou retirer une consigne. Les changements sont enregistrés dans le dossier de travail. La revue rappelle les points en attente sans bloquer la validation."
+  "version": "0.4.23",
+  "taille": 1070592,
+  "sha256": "8e17e6a336af6c7baec4dc093f676c47ef74f1d9354187779702ae9bead94bf4",
+  "nouveautes": "Dans Corrections, clique sur « Checklist » en haut à droite pour ouvrir tes vérifications de rentabilité par agent et par client. Le bouton indique le nombre de points en attente. En fermant la fenêtre, tu retrouves tes filtres et ta sélection. Les consignes et les coches déjà enregistrées sont conservées. La checklist disparaît du menu Suivi."
 }
