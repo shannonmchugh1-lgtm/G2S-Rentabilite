@@ -1,7 +1,7 @@
 {
   "produit": "G2S-Rentabilite-Windows-x64",
-  "version": "0.4.18",
-  "taille": 992256,
-  "sha256": "db04396e6897cf27285bd6ab8b81c869665f337b76c6ba998e0883b9a7f18965",
-  "nouveautes": "Dans Revue mensuelle, coche ou décoche « Inclure l’analyse des marges dans le PDF » avant l’export. La case est décochée par défaut sans historique comparable, même si tu as consulté l’analyse. Ton choix est conservé dans le brouillon du mois. Les classements et le fichier Excel restent inchangés."
+  "version": "0.4.19",
+  "taille": 1000448,
+  "sha256": "cabceff7bd17608074c5e2756d2fa08fbbdd750bacda4c2a3d0b07f5eb833ab1",
+  "nouveautes": "Dans Revue mensuelle, coche « Inclure le détail des sites et des agents dans le PDF » pour voir, sous chaque site, les noms, prénoms, heures et coûts affectés. Cette option est décochée par défaut et indépendante de l’analyse des marges. Les classements en euros et en pourcentage, les résultats par client et par secteur sont conservés. Le PDF nominatif est confidentiel."
 }

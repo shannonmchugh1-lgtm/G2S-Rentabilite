@@ -4,13 +4,13 @@ Ce dépôt distribue les mises à jour de l’application Windows x64. Il contie
 
 ## Sur le PC
 
-Depuis les versions 0.4, 0.4.1 ou 0.4.2, ferme G2S puis ouvre le [correctif Windows 0.4.18](https://github.com/shannonmchugh1-lgtm/G2S-Rentabilite/raw/refs/heads/main/windows/G2S-Mise-a-jour-0.4.18.exe). Si le sélecteur apparaît, choisis le fichier G2S-Rentabilite.exe du dossier habituel. Tu peux conserver ton raccourci.
+Depuis les versions 0.4, 0.4.1 ou 0.4.2, ferme G2S puis ouvre le [correctif Windows 0.4.19](https://github.com/shannonmchugh1-lgtm/G2S-Rentabilite/raw/refs/heads/main/windows/G2S-Mise-a-jour-0.4.19.exe). Si le sélecteur apparaît, choisis le fichier G2S-Rentabilite.exe du dossier habituel. Tu peux conserver ton raccourci.
 
 À partir de la version 0.4.3, ouvre **Mises à jour** en bas à gauche. Aucun compte GitHub ni mot de passe n’est nécessaire.
 
-La recherche en arrière-plan reste facultative. Le logiciel propose **Installer maintenant** ou **Plus tard**. Si tu travailles avec une version de 0.4.8 à 0.4.17, enregistre les corrections en cours et le brouillon avant l’installation. Ouvre le logiciel sans reprendre ce brouillon pour lancer la mise à jour. Le correctif ne modifie ni les données utilisateur ni les exports.
+La recherche en arrière-plan reste facultative. Le logiciel propose **Installer maintenant** ou **Plus tard**. Si tu travailles avec une version de 0.4.8 à 0.4.18, enregistre les corrections en cours et le brouillon avant l’installation. Ouvre le logiciel sans reprendre ce brouillon pour lancer la mise à jour. Le correctif ne modifie ni les données utilisateur ni les exports.
 
-## Reprendre un mois · version 0.4.18
+## Reprendre un mois · version 0.4.19
 
 Termine et exporte le travail ouvert dans les versions antérieures à 0.4.8 avant de les fermer. Elles ne créent pas de brouillon.
 
@@ -32,7 +32,14 @@ Dans **Revue mensuelle**, coche ou décoche **Inclure l’analyse des marges dan
 
 La case cochée lance ou actualise l’analyse au moment de l’export. La décocher retire uniquement les pages d’analyse de ce PDF. Les résultats, les classements, les comparaisons habituelles et l’Excel restent disponibles. Tu peux conserver l’analyse à l’écran et produire les deux versions du PDF sous des noms distincts.
 
-La validation après export conserve les indicateurs par site et les ventilations individuelles dans le dossier de travail. Les contrats datés et les actions enregistrées y restent disponibles. Les identités des agents et les notes de suivi sont exclues du PDF. L’Excel détaillé reste confidentiel. Si le dossier de travail est synchronisé, OneDrive synchronise aussi ces données.
+La validation après export conserve les indicateurs par site et les ventilations individuelles dans le dossier de travail. Les contrats datés et les actions enregistrées y restent disponibles. Les matricules et les notes de suivi restent exclus du PDF de rentabilité. L’Excel détaillé reste confidentiel. Si le dossier de travail est synchronisé, OneDrive synchronise aussi ces données.
+
+## Détail facultatif des sites
+
+Dans **Revue mensuelle**, la case **Inclure le détail des sites et des agents dans le PDF** est décochée par défaut pour chaque nouveau mois. Le brouillon conserve ton choix pour le mois en cours. Tu peux inclure l’analyse des marges indépendamment.
+
+- **Case décochée** — seules les pages « Détail des sites » sont retirées. Les classements de marge brute en euros et en pourcentage, les résultats par client et ceux par secteur (si configurés) sont conservés.
+- **Case cochée** — chaque site présente les noms et prénoms des agents, les heures et le coût affecté à chacun sur ce site. Les totaux tiennent compte de la répartition des heures et des coûts entre les sites. Le PDF porte la mention **CONFIDENTIEL** et le logiciel propose un nom de fichier se terminant par `-Confidentiel.pdf`. Réserve cette version aux destinataires autorisés à consulter les données individuelles.
 
 ## Noms des sites dans le PDF de rentabilité
 
@@ -76,7 +83,7 @@ Dans **Corrections → Agents**, recherche un nom, un prénom ou un matricule. D
 
 **Autres coûts** conserve séparément les coûts ou les heures sans affectation. Aucun salaire n’est estimé pour les heures seules. Ces lignes sont exclues de la marge des sites. Remplacer la prépaie ou le fichier Sage relance les contrôles du mois. Les correspondances explicitement mémorisées sont conservées.
 
-Le classeur Excel détaillé est nominatif et confidentiel. Le filtre **Rubrique** permet de retrouver le détail des agents par site et les lignes hors marge. Le PDF mensuel présente les résultats sans identité d’agent. L’historique des résultats conserve uniquement la période, le code site, la marge et le taux.
+Le classeur Excel détaillé est nominatif et confidentiel. Le filtre **Rubrique** permet de retrouver le détail des agents par site et les lignes hors marge. La revue PDF mensuelle contient les noms des agents uniquement si tu demandes le détail des sites.
 
 ## Anomalies
 
