@@ -4,13 +4,24 @@ Ce dépôt distribue les mises à jour de l’application Windows x64. Il contie
 
 ## Sur le PC
 
-Depuis les versions 0.4, 0.4.1 ou 0.4.2, ferme G2S puis ouvre le [correctif Windows 0.4.21](https://github.com/shannonmchugh1-lgtm/G2S-Rentabilite/raw/refs/heads/main/windows/G2S-Mise-a-jour-0.4.21.exe). Si le sélecteur apparaît, choisis le fichier G2S-Rentabilite.exe du dossier habituel. Tu peux conserver ton raccourci.
+Depuis les versions 0.4, 0.4.1 ou 0.4.2, ferme G2S puis ouvre le [correctif Windows 0.4.22](https://github.com/shannonmchugh1-lgtm/G2S-Rentabilite/raw/refs/heads/main/windows/G2S-Mise-a-jour-0.4.22.exe). Si le sélecteur apparaît, choisis le fichier G2S-Rentabilite.exe du dossier habituel. Tu peux conserver ton raccourci.
 
 À partir de la version 0.4.3, ouvre **Mises à jour** en bas à gauche. Aucun compte GitHub ni mot de passe n’est nécessaire.
 
-La recherche en arrière-plan reste facultative. Le logiciel propose **Installer maintenant** ou **Plus tard**. Si tu travailles avec une version de 0.4.8 à 0.4.20, enregistre les corrections en cours et le brouillon avant l’installation. Ouvre le logiciel sans reprendre ce brouillon pour lancer la mise à jour. Le correctif ne modifie ni les données utilisateur ni les exports.
+La recherche en arrière-plan reste facultative. Le logiciel propose **Installer maintenant** ou **Plus tard**. Si tu travailles avec une version de 0.4.8 à 0.4.21, enregistre les corrections en cours et le brouillon avant l’installation. Ouvre le logiciel sans reprendre ce brouillon pour lancer la mise à jour. Le correctif ne modifie ni les données utilisateur ni les exports.
 
-## Calendriers et historique · version 0.4.21
+## Checklist mensuelle · version 0.4.22
+
+Ouvre **Suivi → Checklist** et choisis le mois. Avec **+ Ajouter**, sélectionne un agent ou un client et saisis la vérification à effectuer. Les noms peuvent aussi être saisis avant les imports. Les points sont regroupés par nom et tu peux les filtrer ou effectuer une recherche.
+
+- **Prise en compte** masque la ligne pour le mois sélectionné. Elle revient le mois suivant.
+- Dans **Prises en compte**, choisis **Remettre à vérifier** pour annuler un clic.
+- **Paramétrer** permet de modifier ou de retirer les consignes à partir du mois choisi. Les mois précédents et les mois validés sont préservés.
+- La revue mensuelle rappelle les vérifications en attente. Elles ne bloquent ni les exports ni la validation du mois. La checklist d’un mois validé reste consultable en lecture seule.
+
+Les consignes et les coches sont enregistrées immédiatement dans le fichier privé checklist.json du dossier de travail. Si tu utilises OneDrive, ferme G2S sur un PC et attends la synchronisation avant de reprendre sur l’autre. Les noms et les consignes restent dans ce dossier et ne sont pas publiés sur GitHub.
+
+## Calendriers et historique
 
 Dans **Suivi → Calendriers**, sélectionne une année et clique sur la ligne d’un mois pour commencer, reprendre le travail ou consulter les résultats. Les deux calendriers sont indépendants.
 

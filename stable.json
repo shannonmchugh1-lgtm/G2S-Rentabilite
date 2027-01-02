@@ -1,7 +1,7 @@
 {
   "produit": "G2S-Rentabilite-Windows-x64",
-  "version": "0.4.21",
-  "taille": 1045504,
-  "sha256": "14fe3edaa6b4dd4d4a922e00a6b067b61136bf8fe22e62fde22f60026db757f3",
-  "nouveautes": "Calendrier de rentabilité • Clique sur les cases PDF ou Excel en pointillés pour passer de N/D à Oui, puis reclique pour annuler. Frais d’apporteur d’affaires • Dans Corrections ou depuis la fiche du site, saisis le montant HT du mois. La déduction apparaît dans la revue PDF et le classeur Excel. Les marges sont calculées sur le CA net après frais."
+  "version": "0.4.22",
+  "taille": 1065984,
+  "sha256": "cdeeb6aa8bf8a5ca91fb96ab360bf47b43d3d08353245c79737d3c2af9f6c079",
+  "nouveautes": "Suivi → Checklist • Ajoute tes vérifications récurrentes par agent ou par client. « Prise en compte » masque la ligne pour le mois choisi. Elle revient le mois suivant. Tu peux annuler un clic, modifier la liste ou retirer une consigne. Les changements sont enregistrés dans le dossier de travail. La revue rappelle les points en attente sans bloquer la validation."
 }
