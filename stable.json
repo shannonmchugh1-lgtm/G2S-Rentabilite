@@ -1,7 +1,7 @@
 {
   "produit": "G2S-Rentabilite-Windows-x64",
-  "version": "0.4.20",
-  "taille": 1025536,
-  "sha256": "e1854bee07862c76d0819e0f4c2f19afc8fcefd50bde8de96f4abdf928e2e38a",
-  "nouveautes": "Dans Calendriers, clique sur un mois pour commencer, reprendre ou consulter. Rentabilité dès juin 2026 • trois imports, corrections, PDF, Excel et validation. Anomalies dès novembre 2026 • prépaie, traitement terminé et PDF. Les mois validés sont en lecture seule dans Historique et ne sont plus proposés en brouillon. N/D signale une étape non vérifiable dans les anciennes données."
+  "version": "0.4.21",
+  "taille": 1045504,
+  "sha256": "14fe3edaa6b4dd4d4a922e00a6b067b61136bf8fe22e62fde22f60026db757f3",
+  "nouveautes": "Calendrier de rentabilité • Clique sur les cases PDF ou Excel en pointillés pour passer de N/D à Oui, puis reclique pour annuler. Frais d’apporteur d’affaires • Dans Corrections ou depuis la fiche du site, saisis le montant HT du mois. La déduction apparaît dans la revue PDF et le classeur Excel. Les marges sont calculées sur le CA net après frais."
 }
